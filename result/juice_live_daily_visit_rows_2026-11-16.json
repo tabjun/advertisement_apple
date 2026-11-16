@@ -1,0 +1,259 @@
+{
+  "checked_on": "2026-11-16",
+  "period": [
+    "2026-10-17",
+    "2026-11-15"
+  ],
+  "product_id": "11659930652",
+  "scope": "individual product visit report; virtualized row captures, completeness checked downstream",
+  "captures": [
+    [
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4031 data item (행) 일별 보기 일별 보기 안내 날짜 채널상품명 채널상품번호",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4040 data item (행) 방문수 방문수 안내 상품결제건수 상품결제건수 안내 구매전환율 구매전환율 안내",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4056 data item (행) 2026-10-17 ~ 2026-11-15 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4106 data item (행) 2026-10-19 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4113 data item (행) 2026-10-20 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4120 data item (행) 2026-10-21 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4127 data item (행) 2026-10-22 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4134 data item (행) 2026-10-23 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4141 data item (행) 2026-10-25 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4148 data item (행) 2026-10-26 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4155 data item (행) 2026-10-27 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4162 data item (행) 2026-10-28 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4169 data item (행) 2026-10-29 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4176 data item (행) 2026-10-31 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4183 data item (행) 2026-11-01 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4190 data item (행) 2026-11-02 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4197 data item (행) 2026-11-03 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4204 data item (행) 2026-11-04 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4211 data item (행) 2026-11-05 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4218 data item (행) 2026-11-07 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4064 data item (행) 42 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4225 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4229 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4233 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4237 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4241 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4245 data item (행) 3 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4249 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4253 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4257 data item (행) 4 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4261 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4265 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4269 data item (행) 3 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4273 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4277 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4281 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4285 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4289 data item (행) 2 0 0.0%"
+    ],
+    [
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4031 data item (행) 일별 보기 일별 보기 안내 날짜 채널상품명 채널상품번호",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4040 data item (행) 방문수 방문수 안내 상품결제건수 상품결제건수 안내 구매전환율 구매전환율 안내",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4056 data item (행) 2026-10-17 ~ 2026-11-15 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4106 data item (행) 2026-10-19 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4113 data item (행) 2026-10-20 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4120 data item (행) 2026-10-21 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4127 data item (행) 2026-10-22 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4134 data item (행) 2026-10-23 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4141 data item (행) 2026-10-25 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4148 data item (행) 2026-10-26 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4155 data item (행) 2026-10-27 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4162 data item (행) 2026-10-28 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4169 data item (행) 2026-10-29 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4176 data item (행) 2026-10-31 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4183 data item (행) 2026-11-01 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4190 data item (행) 2026-11-02 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4197 data item (행) 2026-11-03 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4204 data item (행) 2026-11-04 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4211 data item (행) 2026-11-05 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4218 data item (행) 2026-11-07 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4294 data item (행) 2026-11-08 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4301 data item (행) 2026-11-09 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4308 data item (행) 2026-11-10 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4315 data item (행) 2026-11-11 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4322 data item (행) 2026-11-13 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4329 data item (행) 2026-11-14 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4336 data item (행) 2026-11-15 청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원 11659930652",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4064 data item (행) 42 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4225 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4229 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4233 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4237 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4241 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4245 data item (행) 3 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4249 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4253 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4257 data item (행) 4 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4261 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4265 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4269 data item (행) 3 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4273 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4277 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4281 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4285 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4289 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4343 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4347 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4351 data item (행) 1 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4355 data item (행) 3 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4359 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4363 data item (행) 2 0 0.0%",
+      "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4367 data item (행) 2 0 0.0%"
+    ]
+  ],
+  "parsed_daily_rows": [
+    {
+      "date": "2026-10-19",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-20",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-21",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-22",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-23",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-25",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-26",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-27",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-28",
+      "visits": 4,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-29",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-31",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-01",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-03",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-04",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-05",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-07",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-08",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-09",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-10",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-11",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-13",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-14",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-15",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    }
+  ],
+  "validation": {
+    "positive_date_rows": 24,
+    "visits_sum": 42,
+    "displayed_total": 42,
+    "complete_positive_rows": true,
+    "unlisted_calendar_days": 6,
+    "all_payments_zero": true
+  }
+}

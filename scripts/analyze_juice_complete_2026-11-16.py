@@ -253,6 +253,62 @@ zero42_upper=100*(1-.05**(1/42))
 zero42_prob_if2=(1-.02)**42
 latest=load('juice_access_recheck_2026-11-16.json')
 assert latest['visit_report']['visits']+sum(latest['visit_report']['other_product_visits'])==latest['visit_report']['store_visits']
+live_refresh=load('juice_live_refresh_2026-11-16.json')
+live_daily=load('juice_live_daily_visit_rows_2026-11-16.json')
+live_media_source=load('juice_live_media_2026-11-16.json')
+live_query_source=load('juice_live_queries_2026-11-16.json')
+assert live_media_source['complete'] and live_query_source['complete']
+live_media=[]
+for pg in live_media_source['pages']:
+    for rr in pg:
+        x=rr['cells']
+        if not x: continue
+        assert len(x)==14
+        live_media.append(dict(group=x[0],media=x[1],device=x[2],channel=x[3],
+                               date=datetime.strptime(x[4],'%Y.%m.%d.').date().isoformat(),
+                               impressions=n(x[5]),clicks=n(x[6]),cost_krw=n(x[9]),rank=n(x[10]),
+                               events=n(x[11]),attributed_value_krw=n(x[13])))
+assert len(live_media)==103 and len({tuple(x[k] for k in ['group','media','device','channel','date']) for x in live_media})==103
+assert agg(live_media)['impressions']==489 and agg(live_media)['clicks']==0
+assert {x['group'] for x in live_media}=={'쇼핑검색#1_광고그룹#1'}
+current_devices={k:agg([x for x in live_media if x['device']==k]) for k in ['모바일','PC']}
+current_media=[]
+for name in {x['media'] for x in live_media}:
+    part=[x for x in live_media if x['media']==name];a=agg(part)
+    current_media.append(dict(media=name,**a,avg_rank=sum(x['rank']*x['impressions'] for x in part)/a['impressions']))
+current_media.sort(key=lambda x:x['impressions'],reverse=True)
+current_queries=[]
+for pg in live_query_source['pages']:
+    for rr in pg:
+        x=rr['cells']
+        if not x:continue
+        assert len(x)==16
+        current_queries.append(dict(query=x[0],match_type=x[1],date=datetime.strptime(x[2],'%Y.%m.%d.').date().isoformat(),
+                                    impressions=n(x[3]),clicks=n(x[4]),cost_krw=n(x[7]),events=n(x[8]),attributed_value_krw=n(x[10])))
+assert len(current_queries)==108
+assert len({(x['query'],x['match_type'],x['date']) for x in current_queries})==108
+assert agg(current_queries)['impressions']==sum(x['impressions'] for x in live_media if x['channel']=='검색')==417
+assert agg(current_queries)['clicks']==0
+for day in {x['date'] for x in live_media}:
+    assert sum(x['impressions'] for x in current_queries if x['date']==day)==sum(x['impressions'] for x in live_media if x['date']==day and x['channel']=='검색')
+current_query_agg=[dict(query=q,**agg([x for x in current_queries if x['query']==q])) for q in {x['query'] for x in current_queries}]
+current_query_agg.sort(key=lambda x:x['impressions'],reverse=True)
+assert len(current_query_agg)==51
+writecsv('latest_media_daily.csv',live_media)
+writecsv('latest_queries_daily.csv',current_queries)
+writecsv('latest_queries_aggregated.csv',current_query_agg)
+latest_daily=live_daily['parsed_daily_rows']
+assert len(latest_daily)==24 and len({x['date'] for x in latest_daily})==24
+assert sum(x['visits'] for x in latest_daily)==42 and all(x['payments']==0 for x in latest_daily)
+assert sum(x['visits'] for x in live_refresh['store_routes']['rows'])==93
+writecsv('latest_daily_visits_positive_rows.csv',latest_daily)
+recent_weeks=[]
+for lo,hi in [('2026-11-02','2026-11-08'),('2026-11-09','2026-11-15')]:
+    part=[x for x in latest_daily if lo<=x['date']<=hi]
+    recent_weeks.append(dict(start=lo,end=hi,visits=sum(x['visits'] for x in part),payments=sum(x['payments'] for x in part)))
+assert [x['visits'] for x in recent_weeks]==[9,11]
+route_groups={k:sum(x['visits'] for x in live_refresh['store_routes']['rows'] if x['l1']==k)
+              for k in ['네이버 검색','네이버 광고','네이버 서비스','직유입','네이버 외부']}
 sales=load('juice_followup_summary_2026-11-08.json')['sales_windows']
 assert sum(x['payments'] for x in sales)==6 and sum(x['refunds'] for x in sales)==2
 for a,b in zip(sales,sales[1:]):
@@ -301,6 +357,19 @@ fig.text(.04,.07,'2026년. 선은 독립 이항 가정 Wilson 95% 구간이며 A
 fig.text(.04,.02,'10/26 제목·10/27 홍보문구·10/28 제목 변경. 변경 전 구간도 미개입 기준선이 아님.',fontsize=10)
 figsave(fig,'04_sequential.png')
 
+fig,ax=plt.subplots(figsize=(12,4.8));fig.subplots_adjust(bottom=.25)
+calendar_dates=[(date(2026,10,17)+timedelta(days=i)).isoformat() for i in range(30)]
+visit_by_date={x['date']:x['visits'] for x in latest_daily}
+ax.bar(range(30),[visit_by_date.get(day,0) for day in calendar_dates],color=BLUE)
+unlisted=[i for i,day in enumerate(calendar_dates) if day not in visit_by_date]
+ax.scatter(unlisted,[0]*len(unlisted),s=25,color=GRAY,label='일별 표에 없는 날')
+ax.set_xticks(range(0,30,3),[calendar_dates[i][5:] for i in range(0,30,3)])
+ax.set_yticks(range(5));ax.set_ylabel('상품 방문 (건)');ax.set_title('최근 사과즙 방문: 하루 0~4건, 두 주 9건 → 11건')
+ax.legend(loc='upper right',frameon=False)
+fig.text(.04,.07,'2026.10.17~11.15 · 11/16 실조회. 24개 양수 날짜행 합계 42건 = 기간합계 42건.',fontsize=10)
+fig.text(.04,.02,'회색점은 원표에 행이 없는 날. 비음수 방문수·합계 일치 조건에서 0으로 계산. 고유 방문자 수가 아님.',fontsize=10)
+figsave(fig,'05_recent_visits.png')
+
 summary=dict(request_id=118,computed_on='2026-11-16',product_id=PRODUCT,current_offer=current_offer,
              csv_repairs=csv_repairs,
              historical_total=histtotal,monthly_observed=monthly,missing_history_rows=gaps,
@@ -312,6 +381,17 @@ summary=dict(request_id=118,computed_on='2026-11-16',product_id=PRODUCT,current_
              sample_size_scenarios=scenarios,zero_42_conditional=dict(one_sided_95_upper_pct=zero42_upper,prob_zero_if_rate_2pct=zero42_prob_if2),
              competitor_sample=dict(observed_on=competitors['date'],size=8,min=min(prices),median=median(prices),max=max(prices)),
              latest_store_report=latest,unavailable=['latest ad daily/media/query exports','current price effective timestamp','order-level reconciliation','random assignment','page scroll/first-screen bounce','query x surface x device joint table'])
+summary['live_refresh']=live_refresh
+summary['latest_daily_visits']=latest_daily
+summary['recent_weeks']=recent_weeks
+summary['store_route_groups']=route_groups
+summary['latest_ad_media']=current_media
+summary['latest_ad_devices']=current_devices
+summary['latest_queries']=current_query_agg
+summary['latest_ad_0click_upper95_pct']=100*(1-.05**(1/489))
+summary['latest_ad_prob_0click_if_historical_ctr']=(1-season['clicks']/season['impressions'])**489
+summary['unavailable']=['order-level reconciliation','current price effective timestamp','random assignment',
+                        'page scroll/first-screen bounce','query x surface x device joint table','product x traffic channel joint table']
 sources=[dict(path=str(p.relative_to(ROOT)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in dict.fromkeys(SOURCES)]
 summary['sources']=sources
 (OUT/'analysis.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -346,10 +426,11 @@ md=f'''# 청송사과즙 종합 분석: 유입·클릭 반응과 구매 집계�
 
 ## 핵심 결과
 
-1. 모바일 클릭 92.9%는 효율 우위를 뜻하지 않았다. 모바일 노출도 95.8%였고, 기기 안의 지면별 CTR·평균순위가 달랐다. 모바일은 접점 규모를 근거로 화면 점검을 우선하되, 소재·지면·위치 문제를 분리한다.
-2. 검색 클릭 상위 3개 검색어에 {100*top3['clicks']/qtotal['clicks']:.1f}%의 검색 클릭이 집중됐지만 전체전환 이벤트는 0건이었다. 높은 검색어 CTR을 곧바로 구매 의도나 유망 키워드의 증거로 쓰지 않는다. 외부 지면 혼합·클릭 발생 검색어만 있는 선택 편향을 먼저 확인했다.
-3. 10/17~11/15 사과즙 판매 리포트는 결제 1건, 방문 리포트는 방문 42건·연결 결제 0건이었다. 두 수치를 합쳐 구매율을 만들지 않는다. 현재 29,900원 제안의 구매 효과·가격 효과는 아직 판정할 수 없다.
-4. 제목 변경 전후 CTR은 {before['ctr_pct']:.2f}%→{after['ctr_pct']:.2f}%였으나 클릭은 1회→3회다. 기준기간 안의 제목·홍보문구 변경, 다른 기간의 지면 구성·순위 차이로 인해 무작위 A/B 결과도 단일 변경의 인과효과도 아니다.
+1. 최신 11/9~15 사과즙 광고는 489노출·0클릭·0원이었다. 기기·매체·일별 103행과 소재 합계를 대조했고, 검색어 108행·51개 검색어의 417노출이 검색 지면 합계와 날짜별로도 일치했다. 현재는 클릭 이전의 노출 조건·상품 식별을 우선 점검하되 원인을 단정하지 않는다.
+2. 과거 모바일 클릭 92.9%는 효율 우위를 뜻하지 않았다. 모바일 노출도 95.8%였고, 기기 안의 지면별 CTR·평균순위가 달랐다. 모바일은 접점 규모를 근거로 화면 점검을 우선하되, 소재·지면·위치 문제를 분리한다.
+3. 과거 검색 클릭 상위 3개 검색어에 {100*top3['clicks']/qtotal['clicks']:.1f}%의 검색 클릭이 집중됐지만 전체전환 이벤트는 0건이었다. 높은 검색어 CTR을 구매 의도의 증거로 쓰지 않는다. 최신 자료는 0클릭 검색어도 포함하며 과거 표와 선택범위가 다르다.
+4. 10/17~11/15 사과즙 판매 리포트는 결제 1건, 방문 리포트는 방문 42건·연결 결제 0건이었다. 두 수치를 합쳐 구매율을 만들지 않는다. 현재 29,900원 제안의 구매 효과·가격 효과는 아직 판정할 수 없다.
+5. 제목 변경 전후 CTR은 {before['ctr_pct']:.2f}%→{after['ctr_pct']:.2f}%였으나 클릭은 1회→3회다. 기준기간 안의 제목·홍보문구 변경, 다른 기간의 지면 구성·순위 차이로 인해 무작위 A/B 결과도 단일 변경의 인과효과도 아니다.
 
 ## 1. 데이터 범위와 사용 가능한 분석
 
@@ -360,8 +441,32 @@ md=f'''# 청송사과즙 종합 분석: 유입·클릭 반응과 구매 집계�
 | 기기·매체 | 같은 92일, 51행 | 기기×지면 CTR·CPC·평균순위 | 사용자 수준·검색어 교차 미확보 |
 | 클릭 발생 검색어 | 같은 92일, 23개 | 클릭·비용 집중 및 범위 대조 | 미클릭 검색어와 지면별 검색어 미확보 |
 | 키워드 도구 원셀 | 2026.10.28, 중복제거 364개 | 중복·검색량 대조, 제품 적합성 분류 | 통합검색 월간값, 쇼핑 검색량·유저수 아님 |
-| 상품별 판매·방문 | 2026.10.17~11.15 | 생과 제외, 분모·집계 차이 검증 | 주문 원장 미대조, 행동로그 없음 |
+| 상품별 판매·방문 | 2026.10.17~11.15 | 생과 제외, 분모·집계 차이 검증, 양수 날짜행 24개 실조회 | 주문 원장 미대조, 행동로그 없음 |
 | 제목·문구 변경/후속 광고 | 2026.10.26~11.07 | 개입 일정·CTR 구간·표본 점검 | 순차 관찰, 가격 변경일 미확인 |
+| 최신 광고 기기·매체·일별 | 2026.11.09~11.15, 103행 | 2페이지 전부·489노출 합계 및 날짜별 대조 | 검색어×매체 공동차원은 아님 |
+| 최신 광고 검색어·일별 | 같은 주 108행·51개 검색어 | 0클릭 검색어 포함, 검색 417노출 정합 | 검색어의 기기·매체별 위치는 미확보 |
+
+## 최신 11월 광고에서 확인한 클릭 이전 점검 항목
+
+광고계정→캠페인→광고그룹→사과즙 소재 1개(상품 {PRODUCT})의 11/9~15 실적은 모두 노출 489회·클릭 0회·광고비 0원·구매완료 귀속 0건으로 일치했다. 다차원 보고서는 일별 103행(100+3)을 두 페이지 모두 수집했고, 일별 노출은 50·72·63·64·80·83·77회로 합계 489회였다. 보고서에 표시된 마지막 집계 완료는 11/16 00:20이다.
+
+{table(['기기','최근 노출','노출 비중','클릭'],[[k,num(v['impressions']),f"{100*v['impressions']/489:.1f}%",num(v['clicks'])] for k,v in current_devices.items()])}
+
+{table(['최근 노출 상위 매체','노출','평균순위','클릭'],[[x['media'],num(x['impressions']),f"{x['avg_rank']:.1f}",num(x['clicks'])] for x in current_media[:8]])}
+
+같은 이름의 ‘네이버 통합검색 - 모바일’ 지면은 과거 원행의 평균순위 3.4위에 비해 최근 노출가중 약 7.0위였다. 과거 92일과 최근 7일은 계절·경쟁·광고 구성이 다르므로 순위 하락의 원인이나 영향량을 식별한 것은 아니다. 다만 과거와 현재 CTR을 소재만 바뀐 동일 조건으로 비교할 수 없음을 보여준다.
+
+0/489의 독립 이항 가정 단측 95% CTR 상한은 {100*(1-.05**(1/489)):.2f}%다. 과거 전체 CTR 0.42%가 그대로라고 가정해도 489노출에서 0클릭일 확률은 {100*(1-season['clicks']/season['impressions'])**489:.1f}%다. 따라서 최신 0클릭은 클릭 단계 점검 신호지만 성능 악화의 확정 증거나 새 가격의 실패로 해석하지 않는다.
+
+### 최신 검색어는 0클릭 행까지 포함해 확인
+
+{table(['최근 검색어','노출','클릭'],[[x['query'],num(x['impressions']),num(x['clicks'])] for x in current_query_agg[:8]])}
+
+검색어 108개 날짜행을 두 페이지(100+8)에서 수집했다. 고유 검색어는 51개, 검색어 노출 합계 417회·클릭 0회이며 매체 보고서의 검색 지면 417회와 날짜별로도 일치했다. 콘텐츠 72노출은 검색어 분모에서 제외한다. ‘청송사과즙’ 135회, ‘얼음골사과즙’ 55회, ‘청송사과즙50포’ 20회로 규격·제품형 검색어에도 노출이 있었다. 즉 전체를 상품 무관 키워드 탓으로 설명할 수 없다.
+
+‘청송염소농장’처럼 사과즙과 관련성이 낮아 보이는 검색어도 1회 노출·0클릭·0원으로 관찰됐다. 제외 후보 점검은 가능하나 당장 광고비 손실이 발생했다고 계산하거나 다른 농원 검색어를 모두 제외하지 않는다. 검색어×지면 공동표가 아니므로 각 검색어가 네이버·외부 중 어디에서 노출됐는지는 배분하지 않는다. 과거 특정 조건의 미노출 진단을 현재 모든 지면의 미노출로 재사용하지 않는다.
+
+현재 유입 11건과 해당 광고 클릭 0건이 같은 11/9~15에 관찰됐으므로 전체 방문을 이 광고의 유입으로 설명하지 않는다. 한편 광고관리의 상품정보 라벨은 사용자가 확정한 현재 제안과 일치하지 않는 과거 금액을 표시했다. 이를 현재 판매가로 덮어쓰지 않았고, 할인·캐시·동기화 원인은 미확인이다. 노출 카드/실제 결제와의 정합 점검 대상으로만 남겼다.
 
 **데이터 품질 수정:** 상품일보 CSV의 2025.12.27행은 노출 `1,015`의 쉼표가 인용되지 않아 노출 `1`, 클릭 `015`로 잘못 분리됐고 열 하나가 초과됐다. 그대로 읽은 합계는 노출 25,769회·클릭 127회였다. 해당 날짜의 별도 조회 JSON에서 노출 1,015회·클릭 0회를 확인해 분석용 정제표만 복구했다. 원본 CSV는 보존했다.
 
@@ -430,6 +535,18 @@ md=f'''# 청송사과즙 종합 분석: 유입·클릭 반응과 구매 집계�
 
 장기 스토어 자료는 2025.10.01~2026.11.03 연속 7구간을 상품 ID로 분리해 결제 6건·환불 2건을 확인했다. 반영일·주문 원장 확인 없이 이를 현재 순주문 4건 또는 4박스로 쓰지 않는다. 장기 광고의 전체전환 10건과도 기간·귀속·정의가 달라 직접 대조할 수 없다.
 
+### 이번에 추가 조회한 일별 방문·스토어 유입경로
+
+![최근 일별 사과즙 방문](juice_analysis_2026-11-16/05_recent_visits.png)
+
+사과즙 단독 필터에서 일별 행을 펼친 뒤 화면의 지연 로딩 구간을 끝까지 확인했다. 방문이 기록된 24개 날짜의 합계가 42건으로 기간 합계와 일치했다. 원표에 없는 6일은 비음수 방문수와 합계 일치 조건에서 0으로 계산할 수 있지만, 정제 CSV에는 실제 표시된 양수 날짜행만 보존했다. 방문이 가장 많았던 날도 10/28의 4건이다.
+
+최근 동일 길이의 두 주(11/2~8, 11/9~15)는 방문 9건→11건, +2건이다. 두 주 모두 방문 연결 결제는 0건이다. 유입이 크게 확대됐거나 새 가격·페이지가 효과를 냈다고 판단할 규모와 설계가 아니다.
+
+스토어 전체 경로는 네이버 검색 22건(23.7%), 네이버 광고 8건(8.6%), 네이버 서비스 46건(49.5%), 직유입 13건(14.0%), 네이버 외부 4건(4.3%)으로 합계 93건이다. 외부 4건의 표시 경로는 l.instagram.com이다. 광고/자연검색 이외의 서비스 유입도 크므로 유입 전체를 검색광고로 설명하지 않는다. **이 수치는 생과를 포함한 전체 스토어이므로 사과즙 42건에 같은 비중을 적용하지 않는다.**
+
+매니저 목록에서는 사용자 이름·계정 접두 jun9****·부매니저 권한을 확인해 초대 수락 반영을 직접 확인했다. 본인 계정으로 새로 로그인했을 때의 메뉴 권한은 아직 별도 검증 전이다.
+
 ## 7. 변경 전후: CTR 상승 관찰과 인과효과는 구분
 
 | 구간 | 기간 | 클릭/노출 | CTR | 독립 이항 가정 Wilson 95% 구간 |
@@ -487,8 +604,8 @@ CTR 차이는 +{trial_delta:.2f}%p지만 다음 이유로 개선 성과·A/B 승
 |---|---|---|
 | 가격 변경 효과 | 29,900원 적용 시각·동일기간 일별 가격/유입/주문 | 가격 인하가 구매를 늘렸다는 효과 |
 | 실제 순주문·판매박스·재구매 | 비식별 주문/취소/반품/수량·구매확정 대조 | 광고 전환=순주문, 환불 차감=박스 수 |
-| 최신 일별 유입·광고/자연검색 | 11월 최신 상품별 일별·경로별 집계 | 모든 유입이 광고 또는 모바일이라는 주장 |
-| 최신 기기×지면×검색어 | 현재 보고서 지원범위·내보내기 | 과거 교차가 현재도 같음, 없는 교차표의 추정 결합 |
+| 사과즙 단독 경로×일별·기기 | 상품별 일별과 전체스토어 경로는 확보, 상품×경로·기기는 미확보 | 전체 스토어 경로비중을 사과즙에 적용, 모든 유입이 모바일이라는 주장 |
+| 검색어×지면×기기 공동표 | 기기×매체×일별 및 검색어×일별은 확보. 공동차원은 추가 확인 필요 | 서로 다른 보고서를 억지로 결합한 검색어별 매체·기기 배분 |
 | 상세 첫 화면·스크롤·이탈 | 해당 행동 이벤트·관측 설계 | 모바일 사용자가 어디서 이탈했는지 안다는 주장 |
 | 무작위 A/B·증분효과 | 독립 배정과 충분한 표본·완료기간 | 제목·이미지·가격의 인과효과 |
 | 시장 수요 대비 자연검색 포착 | 같은 기간·키워드군의 수요시계열과 자연유입 | 시장점유율·놓친 매출 산출 |
@@ -502,8 +619,8 @@ CTR 차이는 +{trial_delta:.2f}%p지만 다음 이유로 개선 성과·A/B 승
 ## 근거·재현
 
 - 실행: `py -3.12 -X utf8 scripts/analyze_juice_complete_2026-11-16.py`.
-- [계산·검증·출처 해시](juice_analysis_2026-11-16/analysis.json), [상품일보](juice_analysis_2026-11-16/daily_product.csv), [기기×지면](juice_analysis_2026-11-16/device_surface.csv), [검색어](juice_analysis_2026-11-16/clicked_queries.csv), [요일](juice_analysis_2026-11-16/weekday_92days.csv), [키워드 핵심후보](juice_analysis_2026-11-16/keyword_core.csv).
-- 재계산 범위는 저장된 원자료다. 새로 조회한 11월 광고 실적처럼 표시하지 않는다. 계정·상품·광고 설정은 이 스크립트에서 변경하지 않는다.
+- [계산·검증·출처 해시](juice_analysis_2026-11-16/analysis.json), [상품일보](juice_analysis_2026-11-16/daily_product.csv), [기기×지면](juice_analysis_2026-11-16/device_surface.csv), [검색어](juice_analysis_2026-11-16/clicked_queries.csv), [요일](juice_analysis_2026-11-16/weekday_92days.csv), [키워드 핵심후보](juice_analysis_2026-11-16/keyword_core.csv), [최근 상품 방문 일별 양수행](juice_analysis_2026-11-16/latest_daily_visits_positive_rows.csv).
+- 장기·과거 광고는 저장된 원자료의 재계산이다. 11월 최신 방문·매체·검색어는 이번 실제 화면 조회로 별도 수집했다. 계정·상품·광고 설정은 이 스크립트에서 변경하지 않는다.
 
 {source_lines}
 
