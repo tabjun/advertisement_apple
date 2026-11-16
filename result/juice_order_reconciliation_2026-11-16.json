@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-11-16",
+  "period": [
+    "2026-10-17",
+    "2026-11-16"
+  ],
+  "date_basis": "결제일",
+  "product_filter": "11659930652",
+  "all_order_types": true,
+  "displayed_product_order_count": 1,
+  "records": [
+    {
+      "주문일시": "2026.11.05",
+      "주문상태": "구매확정",
+      "클레임상태": "",
+      "수량클레임 여부": "N",
+      "상품번호": "11659930652",
+      "수량": "1",
+      "옵션정보": "",
+      "판매옵션정보": ""
+    }
+  ],
+  "privacy": "Only date/status/product/quantity/options retained; buyer fields and order identifiers excluded",
+  "amount_fields_available": false
+}
