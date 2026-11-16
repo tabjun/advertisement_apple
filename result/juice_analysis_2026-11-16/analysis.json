@@ -1,0 +1,784 @@
+{
+  "request_id": 118,
+  "computed_on": "2026-11-16",
+  "product_id": "11659930652",
+  "current_offer": {
+    "price_krw": 29900,
+    "shipping_krw": 0,
+    "source": "user request #118, 2026-11-16",
+    "live_ui_reverified": false,
+    "effective_start": null
+  },
+  "csv_repairs": [
+    {
+      "date": "2025-12-27",
+      "issue": "unquoted thousands separator shifted CSV fields",
+      "csv_parsed_impressions": 1,
+      "csv_parsed_clicks": 15,
+      "verified_impressions": 1015,
+      "verified_clicks": 0,
+      "recovery_source": "ads_history_expanded_2026-10-20.json",
+      "raw_file_modified": false
+    }
+  ],
+  "historical_total": {
+    "impressions": 86025.0,
+    "clicks": 348.0,
+    "cost_krw": 26664.0,
+    "events": 10.0,
+    "attributed_value_krw": 318300.0,
+    "ctr_pct": 0.4045335658238884,
+    "cpc_krw": 76.62068965517241
+  },
+  "monthly_observed": [
+    {
+      "month": "2025-05",
+      "observed_rows": 24,
+      "first_date": "2025-05-08",
+      "last_date": "2025-05-31",
+      "impressions": 2532.0,
+      "clicks": 11.0,
+      "cost_krw": 649.0,
+      "events": 1.0,
+      "attributed_value_krw": 24900.0,
+      "ctr_pct": 0.4344391785150079,
+      "cpc_krw": 59.0
+    },
+    {
+      "month": "2025-06",
+      "observed_rows": 30,
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "impressions": 4583.0,
+      "clicks": 4.0,
+      "cost_krw": 396.0,
+      "events": 1.0,
+      "attributed_value_krw": 24900.0,
+      "ctr_pct": 0.08727907484180668,
+      "cpc_krw": 99.0
+    },
+    {
+      "month": "2025-07",
+      "observed_rows": 8,
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-08",
+      "impressions": 526.0,
+      "clicks": 1.0,
+      "cost_krw": 55.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.19011406844106463,
+      "cpc_krw": 55.0
+    },
+    {
+      "month": "2025-10",
+      "observed_rows": 4,
+      "first_date": "2025-10-28",
+      "last_date": "2025-10-31",
+      "impressions": 32.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "month": "2025-11",
+      "observed_rows": 30,
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "impressions": 4138.0,
+      "clicks": 19.0,
+      "cost_krw": 1353.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.45915901401643305,
+      "cpc_krw": 71.21052631578948
+    },
+    {
+      "month": "2025-12",
+      "observed_rows": 31,
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "impressions": 10932.0,
+      "clicks": 34.0,
+      "cost_krw": 2497.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.3110135382363703,
+      "cpc_krw": 73.44117647058823
+    },
+    {
+      "month": "2026-01",
+      "observed_rows": 31,
+      "first_date": "2026-01-01",
+      "last_date": "2026-01-31",
+      "impressions": 11713.0,
+      "clicks": 59.0,
+      "cost_krw": 4631.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 0.5037138222487834,
+      "cpc_krw": 78.49152542372882
+    },
+    {
+      "month": "2026-02",
+      "observed_rows": 28,
+      "first_date": "2026-02-01",
+      "last_date": "2026-02-28",
+      "impressions": 18584.0,
+      "clicks": 64.0,
+      "cost_krw": 5115.0,
+      "events": 1.0,
+      "attributed_value_krw": 29900.0,
+      "ctr_pct": 0.34438226431338786,
+      "cpc_krw": 79.921875
+    },
+    {
+      "month": "2026-03",
+      "observed_rows": 31,
+      "first_date": "2026-03-01",
+      "last_date": "2026-03-31",
+      "impressions": 12873.0,
+      "clicks": 76.0,
+      "cost_krw": 6017.0,
+      "events": 3.0,
+      "attributed_value_krw": 99800.0,
+      "ctr_pct": 0.5903829721121727,
+      "cpc_krw": 79.17105263157895
+    },
+    {
+      "month": "2026-04",
+      "observed_rows": 30,
+      "first_date": "2026-04-01",
+      "last_date": "2026-04-30",
+      "impressions": 7304.0,
+      "clicks": 32.0,
+      "cost_krw": 2422.0,
+      "events": 1.0,
+      "attributed_value_krw": 40000.0,
+      "ctr_pct": 0.43811610076670315,
+      "cpc_krw": 75.6875
+    },
+    {
+      "month": "2026-05",
+      "observed_rows": 27,
+      "first_date": "2026-05-01",
+      "last_date": "2026-05-27",
+      "impressions": 6771.0,
+      "clicks": 22.0,
+      "cost_krw": 1959.0,
+      "events": 2.0,
+      "attributed_value_krw": 69900.0,
+      "ctr_pct": 0.3249150790134397,
+      "cpc_krw": 89.04545454545455
+    },
+    {
+      "month": "2026-09",
+      "observed_rows": 29,
+      "first_date": "2026-09-02",
+      "last_date": "2026-09-30",
+      "impressions": 4464.0,
+      "clicks": 19.0,
+      "cost_krw": 1122.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.42562724014336917,
+      "cpc_krw": 59.05263157894737
+    },
+    {
+      "month": "2026-10",
+      "observed_rows": 19,
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-19",
+      "impressions": 1573.0,
+      "clicks": 7.0,
+      "cost_krw": 448.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.44500953591862685,
+      "cpc_krw": 64.0
+    }
+  ],
+  "missing_history_rows": [
+    {
+      "after": "2025-07-08",
+      "before": "2025-10-28",
+      "missing_rows_days": 111
+    },
+    {
+      "after": "2026-05-27",
+      "before": "2026-09-02",
+      "missing_rows_days": 97
+    }
+  ],
+  "complete_92day_total": {
+    "impressions": 26783.0,
+    "clicks": 112.0,
+    "cost_krw": 8481.0,
+    "events": 1.0,
+    "attributed_value_krw": 28900.0,
+    "ctr_pct": 0.4181757084717918,
+    "cpc_krw": 75.72321428571429
+  },
+  "complete_92day_monthly": [
+    {
+      "month": "2025-11",
+      "calendar_days": 30,
+      "impressions_per_day": 137.93333333333334,
+      "clicks_per_day": 0.6333333333333333,
+      "impressions": 4138.0,
+      "clicks": 19.0,
+      "cost_krw": 1353.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.45915901401643305,
+      "cpc_krw": 71.21052631578948
+    },
+    {
+      "month": "2025-12",
+      "calendar_days": 31,
+      "impressions_per_day": 352.64516129032256,
+      "clicks_per_day": 1.096774193548387,
+      "impressions": 10932.0,
+      "clicks": 34.0,
+      "cost_krw": 2497.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.3110135382363703,
+      "cpc_krw": 73.44117647058823
+    },
+    {
+      "month": "2026-01",
+      "calendar_days": 31,
+      "impressions_per_day": 377.83870967741933,
+      "clicks_per_day": 1.903225806451613,
+      "impressions": 11713.0,
+      "clicks": 59.0,
+      "cost_krw": 4631.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 0.5037138222487834,
+      "cpc_krw": 78.49152542372882
+    }
+  ],
+  "devices": {
+    "모바일": {
+      "impressions": 25657.0,
+      "clicks": 104.0,
+      "cost_krw": 7964.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 0.4053474685271076,
+      "cpc_krw": 76.57692307692308,
+      "impression_share_pct": 95.79584064518538,
+      "click_share_pct": 92.85714285714286,
+      "ctr_wilson_95_pct": [
+        0.33467815483435953,
+        0.4908655404518893
+      ]
+    },
+    "PC": {
+      "impressions": 1126.0,
+      "clicks": 8.0,
+      "cost_krw": 517.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.7104795737122558,
+      "cpc_krw": 64.625,
+      "impression_share_pct": 4.204159354814621,
+      "click_share_pct": 7.142857142857143,
+      "ctr_wilson_95_pct": [
+        0.36044318280902604,
+        1.3956845168599383
+      ]
+    }
+  },
+  "channels": {
+    "네이버 검색": {
+      "impressions": 8457.0,
+      "clicks": 68.0,
+      "cost_krw": 4851.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 0.8040676362776398,
+      "cpc_krw": 71.33823529411765
+    },
+    "외부 검색": {
+      "impressions": 12759.0,
+      "clicks": 36.0,
+      "cost_krw": 2827.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.2821537738067247,
+      "cpc_krw": 78.52777777777777
+    },
+    "콘텐츠": {
+      "impressions": 5567.0,
+      "clicks": 8.0,
+      "cost_krw": 803.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.14370396982216635,
+      "cpc_krw": 100.375
+    }
+  },
+  "surfaces": [
+    {
+      "device": "모바일",
+      "surface": "네이버 통합검색",
+      "impressions": 4539.0,
+      "clicks": 47.0,
+      "cost_krw": 3432.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 1.03547036792245,
+      "cpc_krw": 73.02127659574468,
+      "rank_impression_weighted": 3.3866490416391275,
+      "ctr_wilson_95_low": 0.7796078998902102,
+      "ctr_wilson_95_high": 1.3741423400772976
+    },
+    {
+      "device": "모바일",
+      "surface": "당근마켓 검색",
+      "impressions": 12546.0,
+      "clicks": 34.0,
+      "cost_krw": 2640.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.27100271002710025,
+      "cpc_krw": 77.6470588235294,
+      "rank_impression_weighted": 7.6,
+      "ctr_wilson_95_low": 0.19400464245334098,
+      "ctr_wilson_95_high": 0.3784444921148104
+    },
+    {
+      "device": "모바일",
+      "surface": "쇼핑·플러스스토어 탭",
+      "impressions": 1567.0,
+      "clicks": 10.0,
+      "cost_krw": 814.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.6381620931716656,
+      "cpc_krw": 81.4,
+      "rank_impression_weighted": 8.424313975749842,
+      "ctr_wilson_95_low": 0.34700534887977286,
+      "ctr_wilson_95_high": 1.1707454519294347
+    },
+    {
+      "device": "모바일",
+      "surface": "네이버 콘텐츠·추천",
+      "impressions": 5146.0,
+      "clicks": 6.0,
+      "cost_krw": 616.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.11659541391371939,
+      "cpc_krw": 102.66666666666667,
+      "rank_impression_weighted": 8.131713952584532,
+      "ctr_wilson_95_low": 0.053447335526938394,
+      "ctr_wilson_95_high": 0.2541632763213299
+    },
+    {
+      "device": "모바일",
+      "surface": "통합검색 내 플러스스토어",
+      "impressions": 1691.0,
+      "clicks": 5.0,
+      "cost_krw": 275.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.29568302779420463,
+      "cpc_krw": 55.0,
+      "rank_impression_weighted": 1.0,
+      "ctr_wilson_95_low": 0.1263622168438354,
+      "ctr_wilson_95_high": 0.6903194113200931
+    },
+    {
+      "device": "모바일",
+      "surface": "기타 외부 검색",
+      "impressions": 168.0,
+      "clicks": 2.0,
+      "cost_krw": 187.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 1.1904761904761905,
+      "cpc_krw": 93.5,
+      "rank_impression_weighted": 3.782142857142857,
+      "ctr_wilson_95_low": 0.3270809381439765,
+      "ctr_wilson_95_high": 4.236112876962189
+    },
+    {
+      "device": "PC",
+      "surface": "네이버 통합검색",
+      "impressions": 287.0,
+      "clicks": 5.0,
+      "cost_krw": 275.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 1.7421602787456445,
+      "cpc_krw": 55.0,
+      "rank_impression_weighted": 1.7,
+      "ctr_wilson_95_low": 0.7463844197205302,
+      "ctr_wilson_95_high": 4.0127234725375285
+    },
+    {
+      "device": "PC",
+      "surface": "쇼핑·플러스스토어 탭",
+      "impressions": 168.0,
+      "clicks": 1.0,
+      "cost_krw": 55.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.5952380952380952,
+      "cpc_krw": 55.0,
+      "rank_impression_weighted": 7.817857142857143,
+      "ctr_wilson_95_low": 0.10515153096501174,
+      "ctr_wilson_95_high": 3.294178794081473
+    },
+    {
+      "device": "PC",
+      "surface": "네이버 콘텐츠·추천",
+      "impressions": 421.0,
+      "clicks": 2.0,
+      "cost_krw": 187.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.4750593824228028,
+      "cpc_krw": 93.5,
+      "rank_impression_weighted": 4.43729216152019,
+      "ctr_wilson_95_low": 0.13037523694221873,
+      "ctr_wilson_95_high": 1.7153624277529873
+    },
+    {
+      "device": "PC",
+      "surface": "통합검색 내 플러스스토어",
+      "impressions": 205.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "rank_impression_weighted": 1.0,
+      "ctr_wilson_95_low": 0.0,
+      "ctr_wilson_95_high": 1.8394138991302014
+    },
+    {
+      "device": "PC",
+      "surface": "기타 외부 검색",
+      "impressions": 45.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "rank_impression_weighted": 4.1288888888888895,
+      "ctr_wilson_95_low": 6.938893903907228e-16,
+      "ctr_wilson_95_high": 7.865159873288833
+    }
+  ],
+  "weekday": [
+    {
+      "weekday": "월",
+      "days": 13,
+      "impressions": 3874.0,
+      "clicks": 17.0,
+      "cost_krw": 1430.0,
+      "events": 1.0,
+      "attributed_value_krw": 28900.0,
+      "ctr_pct": 0.43882292204439854,
+      "cpc_krw": 84.11764705882354
+    },
+    {
+      "weekday": "화",
+      "days": 13,
+      "impressions": 4067.0,
+      "clicks": 17.0,
+      "cost_krw": 1166.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.4179985247110893,
+      "cpc_krw": 68.58823529411765
+    },
+    {
+      "weekday": "수",
+      "days": 13,
+      "impressions": 3266.0,
+      "clicks": 11.0,
+      "cost_krw": 803.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.3368034292712799,
+      "cpc_krw": 73.0
+    },
+    {
+      "weekday": "목",
+      "days": 13,
+      "impressions": 3484.0,
+      "clicks": 19.0,
+      "cost_krw": 1386.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.5453501722158438,
+      "cpc_krw": 72.94736842105263
+    },
+    {
+      "weekday": "금",
+      "days": 13,
+      "impressions": 4009.0,
+      "clicks": 20.0,
+      "cost_krw": 1529.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.49887752556747317,
+      "cpc_krw": 76.45
+    },
+    {
+      "weekday": "토",
+      "days": 14,
+      "impressions": 4358.0,
+      "clicks": 12.0,
+      "cost_krw": 924.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.27535566773749426,
+      "cpc_krw": 77.0
+    },
+    {
+      "weekday": "일",
+      "days": 13,
+      "impressions": 3725.0,
+      "clicks": 16.0,
+      "cost_krw": 1243.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.42953020134228187,
+      "cpc_krw": 77.6875
+    }
+  ],
+  "click_day_concentration_pct": {
+    "1": 5.357142857142857,
+    "5": 19.642857142857142,
+    "10": 34.82142857142857
+  },
+  "clicked_query_total": {
+    "impressions": 15283.0,
+    "clicks": 104.0,
+    "cost_krw": 7678.0,
+    "events": 1.0,
+    "attributed_value_krw": 28900.0,
+    "ctr_pct": 0.680494667277367,
+    "cpc_krw": 73.82692307692308
+  },
+  "clicked_query_top3": {
+    "impressions": 10866.0,
+    "clicks": 82.0,
+    "cost_krw": 6270.0,
+    "events": 0.0,
+    "attributed_value_krw": 0.0,
+    "ctr_pct": 0.7546475243879993,
+    "cpc_krw": 76.46341463414635
+  },
+  "min_external_query_impressions": 6826.0,
+  "keyword_groups": {
+    "P1 구매 의도 핵심": 5,
+    "P2 포장명 연결": 2,
+    "다른 구성·생과·산지 검토": 8,
+    "사과 관련 추가 검토": 59,
+    "정보형 / 콘텐츠 검토": 2,
+    "제품 증빙 선행": 9,
+    "주력 대상 아님": 277,
+    "현재 카테고리 진단 불가": 2
+  },
+  "sequential_before": {
+    "period": [
+      "2026-10-21",
+      "2026-10-27"
+    ],
+    "impressions": 623,
+    "clicks": 1,
+    "ctr_pct": 0.16051364365971107,
+    "ctr_wilson_95_pct": [
+      0.028340221094547494,
+      0.9035475375237051
+    ]
+  },
+  "sequential_after": {
+    "period": [
+      "2026-10-28",
+      "2026-11-07"
+    ],
+    "impressions": 594,
+    "clicks": 3,
+    "ctr_pct": 0.5050505050505051,
+    "ctr_wilson_95_pct": [
+      0.1719082922068682,
+      1.4742570373283983
+    ]
+  },
+  "sequential_ctr_delta_pp": 0.344536861390794,
+  "sample_size_scenarios": [
+    {
+      "metric": "구매율 가정",
+      "control": 0.02,
+      "treatment": 0.03,
+      "per_arm": 3826
+    },
+    {
+      "metric": "CTR 가정",
+      "control": 0.0042,
+      "treatment": 0.0063,
+      "per_arm": 18589
+    }
+  ],
+  "zero_42_conditional": {
+    "one_sided_95_upper_pct": 6.884260784039487,
+    "prob_zero_if_rate_2pct": 0.42805066795449304
+  },
+  "competitor_sample": {
+    "observed_on": "2026-10-27",
+    "size": 8,
+    "min": 28000,
+    "median": 30000.0,
+    "max": 30500
+  },
+  "latest_store_report": {
+    "request_id": 117,
+    "checked_on": "2026-11-16",
+    "source": "Live Chrome UI via Computer Use",
+    "store": "청송 삼형제농원",
+    "authentication": "authenticated dashboard confirmed",
+    "current_role": "통합 매니저",
+    "manager_count": 3,
+    "target_account": "jun99120",
+    "target_account_found": false,
+    "invite_form": {
+      "required": [
+        "name",
+        "mobile phone",
+        "role"
+      ],
+      "default_role": "계정 부매니저",
+      "submitted": true,
+      "next": "User must accept invitation SMS using intended personal commerce/Naver account; login and menu permission not yet verified",
+      "result": "Live UI success message 초대 하였습니다.; new manager row 초대중"
+    },
+    "limitations": [
+      "Existing login IDs are masked, but visible prefixes and names do not match target account",
+      "Dashboard counts are store-wide and not attributed to apple juice"
+    ],
+    "sales_report": {
+      "period": [
+        "2026-10-17",
+        "2026-11-15"
+      ],
+      "product_id": "11659930652",
+      "product_payments": 1,
+      "refund_count": 0,
+      "reported_sales_total_krw": 39900,
+      "scope": "sales report, product aggregation; not order ledger",
+      "reference": "Live UI: fixed product row and metric row; only one product row and total both 1/0/0.0%/39900",
+      "warning": "Sales report includes payment-occurring products only; confirmed orders/boxes not yet checked"
+    },
+    "visit_report": {
+      "period": [
+        "2026-10-17",
+        "2026-11-15"
+      ],
+      "product_id": "11659930652",
+      "visits": 42,
+      "product_payments": 0,
+      "displayed_purchase_rate_pct": 0,
+      "store_visits": 93,
+      "other_product_visits": [
+        30,
+        11,
+        10
+      ],
+      "validation": "42+30+11+10=93; product IDs and separate fixed metric rows aligned",
+      "warning": "Visit report includes detail-page visits and linked payments; differs from sales report. Do not compute 1/42 as aligned CVR."
+    },
+    "report_definition": "Live help popup: sales report selects products with payments; visit report selects products with detail-page visits. Cart direct buy and order-history re-buy may bypass detail pages, so payment counts can differ. Exact path of this payment is unverified."
+  },
+  "unavailable": [
+    "latest ad daily/media/query exports",
+    "current price effective timestamp",
+    "order-level reconciliation",
+    "random assignment",
+    "page scroll/first-screen bounce",
+    "query x surface x device joint table"
+  ],
+  "sources": [
+    {
+      "path": "result\\ads_history_expanded_2026-10-20.json",
+      "sha256": "a543a0c719ba29907b6a6f1da17ca2a77105c3a907a5bca450489f13d81d3400"
+    },
+    {
+      "path": "result\\ads_daily_product_2025-11-01_2026-01-31.csv",
+      "sha256": "a84c1858e2c2b5ae30fb057a6af3f4335990651be36d9c1a1b0ac72306a74be7"
+    },
+    {
+      "path": "result\\ads_product_monthly_2025-11-01_2026-01-31.csv",
+      "sha256": "93d0192e4c0965cfd1221f03d898344818ec143442d0a0a29007737f75b35ab5"
+    },
+    {
+      "path": "result\\ads_media_2025-11-01_2026-01-31.json",
+      "sha256": "ca3cb3359783f115cfe9290be50cafb1ae3df7354968cb735eeeb14fac82e13e"
+    },
+    {
+      "path": "result\\ads_search_term_clicks_2025-11-01_2026-01-31.csv",
+      "sha256": "f5c09c87533b8112df217c908ed7ff71092ddfaebb8dbc6bd224a42837100460"
+    },
+    {
+      "path": "result\\juice_keyword_cells_2026-10-28.json",
+      "sha256": "f55bb30f70e899ca332cbdaf1bdd520638387a33bfaac9b7466571592eb38c25"
+    },
+    {
+      "path": "result\\juice_keyword_priority_2026-10-28.csv",
+      "sha256": "18028fe921a88b24947fcd6a7f137351b3e03f8a2b866d56fb278a97ec3aa054"
+    },
+    {
+      "path": "result\\juice_title_trial_2026-10-28.json",
+      "sha256": "132d97d13fb83b4bfb585943edeb47563101eaa706cdebc56459bd9c3861251a"
+    },
+    {
+      "path": "result\\juice_trial_2026-10-27.json",
+      "sha256": "8bdf1b35a91c91b36761a00c386ea45ded014eeb7023f58432b624d9bc3e27df"
+    },
+    {
+      "path": "result\\apple_juice_execution_2026-10-26.json",
+      "sha256": "ce779c8f86f90b536f171d2eaf34f3bd3b0655d7209c3dbdeea6475d81c3df46"
+    },
+    {
+      "path": "result\\juice_access_data_followup_2026-11-08.json",
+      "sha256": "d277806b7a8d43ca9a0f54550876faa6175d687c62d4649c9eb96a3150c103a4"
+    },
+    {
+      "path": "result\\juice_access_recheck_2026-11-16.json",
+      "sha256": "504f2eef51137088047d83312f3dc35605a8a7688a266d455cbf32958584fed8"
+    },
+    {
+      "path": "result\\juice_followup_summary_2026-11-08.json",
+      "sha256": "962aafe9a33249b905505bdddf2b64a27968bd3fac6b70bcfba722e5dd719c51"
+    },
+    {
+      "path": "result\\juice_competitors_2026-10-27.json",
+      "sha256": "8c8b88fe80a2a3ab831fc571dbbd82ddb8ed6001181b1f96ec6809a3cfca0bc3"
+    },
+    {
+      "path": "result\\juice_market_reviewed_2026-10-28.json",
+      "sha256": "d1a5d5a7455f7f24144e3d90b54f8274b92ce9ffa3bd8e33654ab80b7eea4824"
+    }
+  ],
+  "validation_checks": [
+    "322 unique historical dates",
+    "92 complete dates after independently evidenced one-row CSV recovery",
+    "history = recovered daily = monthly = media totals",
+    "search clicks/cost/events reconciled",
+    "364 keyword identities and volumes reconciled",
+    "store product visits sum reconciled"
+  ]
+}
