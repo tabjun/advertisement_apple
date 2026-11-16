@@ -5,7 +5,8 @@
   "current_offer": {
     "price_krw": 29900,
     "shipping_krw": 0,
-    "source": "user request #118, 2026-11-16",
+    "source": "user clarification #119, 2026-11-16",
+    "status": "planned_not_applied",
     "live_ui_reverified": false,
     "effective_start": null
   },
