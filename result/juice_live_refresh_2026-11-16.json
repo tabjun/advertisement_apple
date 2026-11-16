@@ -1,0 +1,137 @@
+{
+  "checked_on": "2026-11-16",
+  "request_id": 118,
+  "manager_acceptance": {
+    "status": "accepted row observed",
+    "account_prefix": "jun9****",
+    "role": "계정 부매니저",
+    "target_name_matches": true,
+    "evidence": "Live manager table replaced 초대중 with Naver ID jun9**** and matching user name",
+    "personal_account_login_verified": false
+  },
+  "current_offer": {
+    "price_krw": 29900,
+    "shipping_krw": 0,
+    "source": "user #118",
+    "live_verified": false
+  },
+  "store_routes": {
+    "period": [
+      "2026-10-17",
+      "2026-11-15"
+    ],
+    "scope": "whole store, not apple juice alone",
+    "visits_total": 93,
+    "attributed_payments": 0,
+    "rows": [
+      {
+        "visits": 14,
+        "l2": "스토어 내부",
+        "l1": "네이버 서비스",
+        "l3": "스토어 홈"
+      },
+      {
+        "visits": 13,
+        "l2": "-",
+        "l1": "직유입",
+        "l3": "-"
+      },
+      {
+        "visits": 12,
+        "l2": "네이버 페이",
+        "l1": "네이버 서비스",
+        "l3": "결제내역"
+      },
+      {
+        "visits": 11,
+        "l2": "가격비교 검색",
+        "l1": "네이버 검색",
+        "l3": "검색"
+      },
+      {
+        "visits": 10,
+        "l2": "네이버플러스스토어",
+        "l1": "네이버 서비스",
+        "l3": "마이쇼핑"
+      },
+      {
+        "visits": 8,
+        "l2": "검색 광고",
+        "l1": "네이버 광고",
+        "l3": "쇼핑검색광고"
+      },
+      {
+        "visits": 6,
+        "l2": "통합검색",
+        "l1": "네이버 검색",
+        "l3": "가격비교"
+      },
+      {
+        "visits": 4,
+        "l2": "통합검색",
+        "l1": "네이버 검색",
+        "l3": "기타"
+      },
+      {
+        "visits": 4,
+        "l2": "네이버 페이",
+        "l1": "네이버 서비스",
+        "l3": "장바구니"
+      },
+      {
+        "visits": 4,
+        "l2": "l.instagram.com",
+        "l1": "네이버 외부",
+        "l3": "-"
+      },
+      {
+        "visits": 3,
+        "l2": "네이버 쇼핑 이외 서비스",
+        "l1": "네이버 서비스",
+        "l3": "네이버MY플레이스"
+      },
+      {
+        "visits": 2,
+        "l2": "네이버플러스스토어",
+        "l1": "네이버 서비스",
+        "l3": "네플스홈 > 홈탭"
+      },
+      {
+        "visits": 1,
+        "l2": "가격비교 검색",
+        "l1": "네이버 검색",
+        "l3": "카탈로그"
+      },
+      {
+        "visits": 1,
+        "l2": "기타",
+        "l1": "네이버 서비스",
+        "l3": "-"
+      }
+    ],
+    "evidence": "Live visit report path-level fixed rows and metric rows aligned; visit sum=93"
+  },
+  "ads_account_week": {
+    "account": "1755169",
+    "period": [
+      "2026-11-09",
+      "2026-11-15"
+    ],
+    "impressions": 489,
+    "clicks": 0,
+    "total_conversion_events": 0,
+    "scope": "account/campaign/group and one target product material all reconciled",
+    "source": "Live Ads dashboard date button and metric cards",
+    "product_id": "11659930652",
+    "cost_krw": 0,
+    "purchase_complete_events": 0
+  },
+  "catalog_display_check": {
+    "source": "ad management material label, not checkout",
+    "displayed_catalog_label_krw": 39900,
+    "shipping": "무료배송",
+    "actual_current_offer": "User confirmed29900free",
+    "interpretation": "Catalog label not used as current effective price; sale discount/cache/synchronization cause unverified",
+    "changed": false
+  }
+}

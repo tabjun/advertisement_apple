@@ -704,13 +704,1128 @@
     "report_definition": "Live help popup: sales report selects products with payments; visit report selects products with detail-page visits. Cart direct buy and order-history re-buy may bypass detail pages, so payment counts can differ. Exact path of this payment is unverified."
   },
   "unavailable": [
-    "latest ad daily/media/query exports",
-    "current price effective timestamp",
     "order-level reconciliation",
+    "current price effective timestamp",
     "random assignment",
     "page scroll/first-screen bounce",
-    "query x surface x device joint table"
+    "query x surface x device joint table",
+    "product x traffic channel joint table"
   ],
+  "live_refresh": {
+    "checked_on": "2026-11-16",
+    "request_id": 118,
+    "manager_acceptance": {
+      "status": "accepted row observed",
+      "account_prefix": "jun9****",
+      "role": "계정 부매니저",
+      "target_name_matches": true,
+      "evidence": "Live manager table replaced 초대중 with Naver ID jun9**** and matching user name",
+      "personal_account_login_verified": false
+    },
+    "current_offer": {
+      "price_krw": 29900,
+      "shipping_krw": 0,
+      "source": "user #118",
+      "live_verified": false
+    },
+    "store_routes": {
+      "period": [
+        "2026-10-17",
+        "2026-11-15"
+      ],
+      "scope": "whole store, not apple juice alone",
+      "visits_total": 93,
+      "attributed_payments": 0,
+      "rows": [
+        {
+          "visits": 14,
+          "l2": "스토어 내부",
+          "l1": "네이버 서비스",
+          "l3": "스토어 홈"
+        },
+        {
+          "visits": 13,
+          "l2": "-",
+          "l1": "직유입",
+          "l3": "-"
+        },
+        {
+          "visits": 12,
+          "l2": "네이버 페이",
+          "l1": "네이버 서비스",
+          "l3": "결제내역"
+        },
+        {
+          "visits": 11,
+          "l2": "가격비교 검색",
+          "l1": "네이버 검색",
+          "l3": "검색"
+        },
+        {
+          "visits": 10,
+          "l2": "네이버플러스스토어",
+          "l1": "네이버 서비스",
+          "l3": "마이쇼핑"
+        },
+        {
+          "visits": 8,
+          "l2": "검색 광고",
+          "l1": "네이버 광고",
+          "l3": "쇼핑검색광고"
+        },
+        {
+          "visits": 6,
+          "l2": "통합검색",
+          "l1": "네이버 검색",
+          "l3": "가격비교"
+        },
+        {
+          "visits": 4,
+          "l2": "통합검색",
+          "l1": "네이버 검색",
+          "l3": "기타"
+        },
+        {
+          "visits": 4,
+          "l2": "네이버 페이",
+          "l1": "네이버 서비스",
+          "l3": "장바구니"
+        },
+        {
+          "visits": 4,
+          "l2": "l.instagram.com",
+          "l1": "네이버 외부",
+          "l3": "-"
+        },
+        {
+          "visits": 3,
+          "l2": "네이버 쇼핑 이외 서비스",
+          "l1": "네이버 서비스",
+          "l3": "네이버MY플레이스"
+        },
+        {
+          "visits": 2,
+          "l2": "네이버플러스스토어",
+          "l1": "네이버 서비스",
+          "l3": "네플스홈 > 홈탭"
+        },
+        {
+          "visits": 1,
+          "l2": "가격비교 검색",
+          "l1": "네이버 검색",
+          "l3": "카탈로그"
+        },
+        {
+          "visits": 1,
+          "l2": "기타",
+          "l1": "네이버 서비스",
+          "l3": "-"
+        }
+      ],
+      "evidence": "Live visit report path-level fixed rows and metric rows aligned; visit sum=93"
+    },
+    "ads_account_week": {
+      "account": "1755169",
+      "period": [
+        "2026-11-09",
+        "2026-11-15"
+      ],
+      "impressions": 489,
+      "clicks": 0,
+      "total_conversion_events": 0,
+      "scope": "account/campaign/group and one target product material all reconciled",
+      "source": "Live Ads dashboard date button and metric cards",
+      "product_id": "11659930652",
+      "cost_krw": 0,
+      "purchase_complete_events": 0
+    },
+    "catalog_display_check": {
+      "source": "ad management material label, not checkout",
+      "displayed_catalog_label_krw": 39900,
+      "shipping": "무료배송",
+      "actual_current_offer": "User confirmed29900free",
+      "interpretation": "Catalog label not used as current effective price; sale discount/cache/synchronization cause unverified",
+      "changed": false
+    }
+  },
+  "latest_daily_visits": [
+    {
+      "date": "2026-10-19",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-20",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-21",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-22",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-23",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-25",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-26",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-27",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-28",
+      "visits": 4,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-29",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-10-31",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-01",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-03",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-04",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-05",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-07",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-08",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-09",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-10",
+      "visits": 1,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-11",
+      "visits": 3,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-13",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-14",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    },
+    {
+      "date": "2026-11-15",
+      "visits": 2,
+      "payments": 0,
+      "reported_cvr_pct": 0.0
+    }
+  ],
+  "recent_weeks": [
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "visits": 9,
+      "payments": 0
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "visits": 11,
+      "payments": 0
+    }
+  ],
+  "store_route_groups": {
+    "네이버 검색": 22,
+    "네이버 광고": 8,
+    "네이버 서비스": 46,
+    "직유입": 13,
+    "네이버 외부": 4
+  },
+  "latest_ad_media": [
+    {
+      "media": "네이버 통합검색 - 모바일",
+      "impressions": 112.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 7.046428571428571
+    },
+    {
+      "media": "당근마켓-모바일",
+      "impressions": 70.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 4.295714285714285
+    },
+    {
+      "media": "네이버플러스 스토어 검색창 - 모바일",
+      "impressions": 45.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 13.204444444444446
+    },
+    {
+      "media": "네이버플러스 스토어 - 모바일",
+      "impressions": 41.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 9.014634146341463
+    },
+    {
+      "media": "네이버 쇼핑 - 모바일",
+      "impressions": 37.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 10.848648648648648
+    },
+    {
+      "media": "다음-모바일",
+      "impressions": 34.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 4.135294117647058
+    },
+    {
+      "media": "네이버 검색탭 - 모바일",
+      "impressions": 29.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 8.858620689655172
+    },
+    {
+      "media": "네이버 검색탭",
+      "impressions": 21.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 4.714285714285714
+    },
+    {
+      "media": "네이버 통합검색 - PC",
+      "impressions": 18.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 1.5666666666666667
+    },
+    {
+      "media": "네이버 통합검색 추천-모바일",
+      "impressions": 13.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 4.3769230769230765
+    },
+    {
+      "media": "네이버 통합검색 네이버플러스 스토어 - PC",
+      "impressions": 13.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 1.0
+    },
+    {
+      "media": "네이버 쇼핑 스마트스토어 추천 - 모바일",
+      "impressions": 10.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 5.1
+    },
+    {
+      "media": "네이버 쇼핑 - PC",
+      "impressions": 7.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 10.142857142857142
+    },
+    {
+      "media": "네이버 메인 - 모바일",
+      "impressions": 6.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 3.1666666666666665
+    },
+    {
+      "media": "에누리-모바일",
+      "impressions": 5.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 9.4
+    },
+    {
+      "media": "Bing-PC",
+      "impressions": 5.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 2.0
+    },
+    {
+      "media": "네이버플러스 스토어 - PC",
+      "impressions": 4.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 9.0
+    },
+    {
+      "media": "네이버플러스 스토어 검색창 - PC",
+      "impressions": 4.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 13.25
+    },
+    {
+      "media": "네이버플러스 스토어탭 추천 - 모바일",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 13.333333333333334
+    },
+    {
+      "media": "네이트검색-모바일",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 5.7
+    },
+    {
+      "media": "네이버 쇼핑 스마트스토어 추천 - PC",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 3.7000000000000006
+    },
+    {
+      "media": "쇼핑하우-모바일",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 5.333333333333333
+    },
+    {
+      "media": "다음-PC",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 6.0
+    },
+    {
+      "media": "네이버 카페 - 모바일",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 7.0
+    },
+    {
+      "media": "에누리-PC",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null,
+      "avg_rank": 3.0
+    }
+  ],
+  "latest_ad_devices": {
+    "모바일": {
+      "impressions": 412.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    "PC": {
+      "impressions": 77.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    }
+  },
+  "latest_queries": [
+    {
+      "query": "청송사과즙",
+      "impressions": 135.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과즙",
+      "impressions": 55.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "삼이네농원",
+      "impressions": 28.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과",
+      "impressions": 26.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골신씨농장",
+      "impressions": 24.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송사과즙50포",
+      "impressions": 20.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "삼형제농장",
+      "impressions": 13.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과하나",
+      "impressions": 12.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "하나농원",
+      "impressions": 10.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송사과",
+      "impressions": 8.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과즙청송",
+      "impressions": 8.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "삼형제농원",
+      "impressions": 7.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송털보네사과즙",
+      "impressions": 6.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과주스",
+      "impressions": 5.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과즙50포",
+      "impressions": 4.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송얼음골사과",
+      "impressions": 4.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과하나가격",
+      "impressions": 4.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "형제농원",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "법수삼형제농장",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송사과주스",
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "싱싱청송사과즙",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "삼이랑농원",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송꿀사과즙",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송얼음골미역국",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "형제들농원",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과즙50포",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송홈골농원사과즙",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과즙50개",
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "형제농원김철현",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과즙수연농원",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "착한사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과하나청송사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송싱싱순사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골농장금정산성",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "면천삼형제농장",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송사과즙농협",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과즙[220ML",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "형제농원아기",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "\\형제농원김철현",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과하나에",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골수재농원",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과생즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "얼음골사과즙만석농원",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송형제사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송사과즈ㅜㅂ",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "예산읍지곡리하나농장",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "대흥농원얼음골사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송삼부자사과즙",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "사과물래청송사과즙50포",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "청송염소농장",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    },
+    {
+      "query": "신평면형제농장전화번호",
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "cost_krw": 0.0,
+      "events": 0.0,
+      "attributed_value_krw": 0.0,
+      "ctr_pct": 0.0,
+      "cpc_krw": null
+    }
+  ],
+  "latest_ad_0click_upper95_pct": 0.6107514710376294,
+  "latest_ad_prob_0click_if_historical_ctr": 0.12884221463017104,
   "sources": [
     {
       "path": "result\\ads_history_expanded_2026-10-20.json",
@@ -759,6 +1874,22 @@
     {
       "path": "result\\juice_access_recheck_2026-11-16.json",
       "sha256": "504f2eef51137088047d83312f3dc35605a8a7688a266d455cbf32958584fed8"
+    },
+    {
+      "path": "result\\juice_live_refresh_2026-11-16.json",
+      "sha256": "96977c43035695c43a4b2559d333534858fc3ab65912df00996b4f6f528f0583"
+    },
+    {
+      "path": "result\\juice_live_daily_visit_rows_2026-11-16.json",
+      "sha256": "614fc7402ff386817d89adf6b93b019dd10d0c75aa8818c77deb835b29b9f428"
+    },
+    {
+      "path": "result\\juice_live_media_2026-11-16.json",
+      "sha256": "7e4de2bf3012bf0e5ab89241138b213231034eb4f2d4c8fff02443ab416eac83"
+    },
+    {
+      "path": "result\\juice_live_queries_2026-11-16.json",
+      "sha256": "536649d8c347ec0b32123aa2bc454b0912c8f5d1f8d76cbc5374872739c7ef0b"
     },
     {
       "path": "result\\juice_followup_summary_2026-11-08.json",
