@@ -1,0 +1,58 @@
+{
+  "request_id": 117,
+  "checked_on": "2026-11-16",
+  "source": "Live Chrome UI via Computer Use",
+  "store": "청송 삼형제농원",
+  "authentication": "authenticated dashboard confirmed",
+  "current_role": "통합 매니저",
+  "manager_count": 3,
+  "target_account": "jun99120",
+  "target_account_found": false,
+  "invite_form": {
+    "required": [
+      "name",
+      "mobile phone",
+      "role"
+    ],
+    "default_role": "계정 부매니저",
+    "submitted": true,
+    "next": "User must accept invitation SMS using intended personal commerce/Naver account; login and menu permission not yet verified",
+    "result": "Live UI success message 초대 하였습니다.; new manager row 초대중"
+  },
+  "limitations": [
+    "Existing login IDs are masked, but visible prefixes and names do not match target account",
+    "Dashboard counts are store-wide and not attributed to apple juice"
+  ],
+  "sales_report": {
+    "period": [
+      "2026-10-17",
+      "2026-11-15"
+    ],
+    "product_id": "11659930652",
+    "product_payments": 1,
+    "refund_count": 0,
+    "reported_sales_total_krw": 39900,
+    "scope": "sales report, product aggregation; not order ledger",
+    "reference": "Live UI: fixed product row and metric row; only one product row and total both 1/0/0.0%/39900",
+    "warning": "Sales report includes payment-occurring products only; confirmed orders/boxes not yet checked"
+  },
+  "visit_report": {
+    "period": [
+      "2026-10-17",
+      "2026-11-15"
+    ],
+    "product_id": "11659930652",
+    "visits": 42,
+    "product_payments": 0,
+    "displayed_purchase_rate_pct": 0,
+    "store_visits": 93,
+    "other_product_visits": [
+      30,
+      11,
+      10
+    ],
+    "validation": "42+30+11+10=93; product IDs and separate fixed metric rows aligned",
+    "warning": "Visit report includes detail-page visits and linked payments; differs from sales report. Do not compute 1/42 as aligned CVR."
+  },
+  "report_definition": "Live help popup: sales report selects products with payments; visit report selects products with detail-page visits. Cart direct buy and order-history re-buy may bypass detail pages, so payment counts can differ. Exact path of this payment is unverified."
+}
