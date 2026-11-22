@@ -1,0 +1,21 @@
+{
+  "source": "result/juice_eda_decisions_2026-10-28.json",
+  "period": [
+    "2025-11-01",
+    "2026-01-31"
+  ],
+  "scope": "historical ad group; not all customers or buyer device share",
+  "impressions": {
+    "total": 26783,
+    "mobile": 25657,
+    "pc": 1126,
+    "mobile_share_pct": 95.79584064518538
+  },
+  "clicks": {
+    "total": 112,
+    "mobile": 104,
+    "pc": 8,
+    "mobile_share_pct": 92.85714285714286
+  },
+  "interpretation": "Mobile exposure scale prioritizes mobile-facing ad, SEO and detail-page design. This is a strategy and production output, not a measured sales lift."
+}
