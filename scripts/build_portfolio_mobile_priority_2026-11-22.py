@@ -5,9 +5,9 @@ sys.path.insert(0,str(ROOT/'.venv-report'))
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.font_manager import FontProperties
-font=FontProperties(fname='C:/Windows/Fonts/malgun.ttf')
-plt.rcParams.update({'font.family':font.get_name(),'axes.unicode_minus':False,'svg.fonttype':'none'})
+from chart_fonts import korean_font_family
+font_family=korean_font_family()
+plt.rcParams.update({'font.family':font_family,'axes.unicode_minus':False,'svg.fonttype':'none'})
 d=json.loads((ROOT/'result/juice_eda_decisions_2026-10-28.json').read_text(encoding='utf-8'))
 mi=d['devices']['모바일']['impressions'];mc=d['devices']['모바일']['clicks']
 ti=d['total']['impressions'];tc=d['total']['clicks']
