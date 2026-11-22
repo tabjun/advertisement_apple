@@ -13,8 +13,8 @@ t=s['total']; q=s['top3']; qt=s['clicked_query_totals']
 competitor_table='\n'.join(f"| [{x['seller']}]({x['url']}) | {x['price']:,}원 | {x['reviews']:,} | {x['scope']} |" for x in c)
 monthly_table='\n'.join(f"| {m['month']} | {m['rows']} | {m['impressions']:,.0f} | {m['clicks']:.0f} | {m['cost']:,.0f} | {m['conversions']:.0f} | {m['ctr']:.2f}% |" for m in s['monthly'])
 media_table='\n'.join(f"| {k} | {v['impressions']:,.0f} | {v['clicks']:.0f} | {v['cost']:,.0f}원 | {v['ctr']:.2f}% | {v['cpc']:.1f}원 | {v['conversions']:.0f} |" for k,v in s['media_groups'].items())
-growth=(Path(__file__).parent/'growth_report_section.md').read_text(encoding='utf-8')
-ad_plan=(Path(__file__).parent/'ad_plan_section.md').read_text(encoding='utf-8')
+growth=(Path(__file__).parent/'growth_report_section.md').read_text(encoding='utf-8').replace('(../result/', '(')
+ad_plan=(Path(__file__).parent/'ad_plan_section.md').read_text(encoding='utf-8').replace('(../result/', '(')
 trial_file=R/'juice_trial_2026-10-27.json'
 trial=''
 if trial_file.exists():
@@ -231,7 +231,7 @@ if trial_file.exists():
 candidates_path=Path(__file__).parent/'growth_candidates_section.md'
 if candidates_path.exists():
     insertion=report.index('\n\n')
-    report=report[:insertion]+'\n\n'+candidates_path.read_text(encoding='utf-8')+report[insertion:]
+    report=report[:insertion]+'\n\n'+candidates_path.read_text(encoding='utf-8').replace('(../result/', '(')+report[insertion:]
 # GFM interprets paired single tildes as strikethrough; use a range dash.
 path.write_text(report.replace('~','–'),encoding='utf-8')
 print(f'Updated {path.name}: {len(c)} competitors, 11 charts plus market-trend evidence')
