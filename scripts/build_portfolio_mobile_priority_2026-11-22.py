@@ -34,6 +34,8 @@ fig.text(.045,.035,'2025.11–2026.01 · 광고그룹 매체 리포트 51행 재
 out=ROOT/'result/portfolio_mobile_priority_2026-11-22'
 out.mkdir(parents=True,exist_ok=True)
 for ext in ['png','svg']:fig.savefig(out/f'mobile_priority.{ext}',dpi=220,facecolor='white')
+svg=out/'mobile_priority.svg'
+svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
 plt.close(fig)
 (out/'chart_data.json').write_text(json.dumps({'source':'result/juice_eda_decisions_2026-10-28.json','period':['2025-11-01','2026-01-31'],'scope':'historical ad group; not all customers or buyer device share','impressions':{'total':ti,'mobile':mi,'pc':ti-mi,'mobile_share_pct':shares[0]},'clicks':{'total':tc,'mobile':mc,'pc':tc-mc,'mobile_share_pct':shares[1]},'interpretation':'Mobile exposure scale prioritizes mobile-facing ad, SEO and detail-page design. This is a strategy and production output, not a measured sales lift.'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(str(out/'mobile_priority.png'))
