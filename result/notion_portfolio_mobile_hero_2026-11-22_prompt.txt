@@ -1,0 +1,16 @@
+Mode: built-in image_gen
+Use case: infographic-diagram. Create ONE finished illustration for the top of a Korean Notion portfolio body. Landscape exact 16:9 composition. White background. Flat vector illustration appearance, thin uniform strokes, generous white space. Navy #1F3A5F and blue #2E6DA8 with neutral light grays only, plus one small red apple as the sole red accent. NO shadows, gradients, 3D, gloss or texture.
+
+Layout read left to right in three zones, centered with comfortable margins:
+LEFT (~43%): an abstract advertising report sheet, a thin navy outline and a small pale-gray tabular grid with no readable text or numbers. Below/overlapping naturally, two very clear horizontal 100% stacked bars, identical total length. Upper bar 95.8% filled solid deep blue and 4.2% light gray at its RIGHT end. Lower bar 92.9% filled solid deep blue and 7.1% light gray at its RIGHT end. Place a crisp large Korean gothic/sans-serif label directly above EACH bar. Upper EXACT label: "노출 95.8% 모바일". Lower EXACT label: "클릭 92.9% 모바일". Use those as full single-line labels, not separate legends. There are exactly two bars.
+CENTER (~15%): thin navy arrow pointing right and the small exact Korean label "모바일 우선" above the arrow.
+RIGHT (~36%): upright smartphone outline in navy, generic original wireframe interface, NOT a copy of any actual portal/store. At top of phone screen a simple generic search-result product card with blue/navy line-art apple juice pouch AND a plain carton box, an empty pale gray line standing in for a product name, and only this exact visible product text: "120ml × 50포". Below, a thin divider and a minimalist detail-page first-view wireframe with gray placeholder blocks suggesting product photo, package contents, and delivery information. These blocks have NO text and NO icons implying metrics. Phone not overly tall for landscape; all text must remain easily readable. Beside phone near bottom right, ONE small red apple, flat silhouette, navy stem/leaf so no green accent. Pouches and cartons otherwise unbranded, no red apples on them.
+
+STRICT TEXT WHITELIST: the ONLY four text strings in the entire illustration are:
+노출 95.8% 모바일
+클릭 92.9% 모바일
+모바일 우선
+120ml × 50포
+Render them verbatim with clear Korean gothic typography. No title, caption, other letters, numbers, legend, axes, sheet headings, paragraph, UI label, status bar clock or English. Product-name/photo/contents/shipping placeholders must be abstract light gray rectangles, NOT written labels.
+
+Do not include any real shopping mall or portal logo, recognizable brand UI, price, discount, star ratings, sales volume, farm name, person's face, people, watermark, or decorative scenery. This is a clean editorial illustration linking ad-data analysis to mobile-first product presentation, not a live screenshot or claim of sales lift.
