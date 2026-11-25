@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>청송사과즙 · 삼형제농원</title>
+  <title>청송 얼음골 사과즙 · 삼형제농원</title>
   <style>
     :root {
       --paper: #fbf7ef;
@@ -37,19 +37,13 @@
     .hero-spec { margin-top: 10px; font-size: clamp(22px, 4.7vw, 39px); font-weight: 700 }
     .hero img { margin: clamp(16px, 3.6vw, 34px) auto 0 }
     .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 3vw, 24px) }
-    .intro { align-items: center; background: var(--paper) }
-    .intro h2 { color: var(--red); font-size: clamp(30px, 5.1vw, 44px) }
-    .intro img { aspect-ratio: 1; object-fit: cover }
     figcaption { margin-top: 8px; font-size: clamp(13px, 2.1vw, 18px); line-height: 1.45 }
-    .intro figcaption { color: var(--muted) }
     .orchard { background: var(--green); color: #fff9ec }
     .orchard .section-copy { color: #e4e7d8 }
     .orchard-wide { margin: 0 calc(-1 * var(--gutter)) }
     .orchard-wide img { aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 67% }
     .branches { margin-top: clamp(14px, 3.5vw, 28px) }
     .branches img { aspect-ratio: 16 / 9; object-fit: cover }
-    .orchard-details { margin-top: clamp(20px, 4vw, 34px) }
-    .orchard-details img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 60% }
     .manufacturing { background: var(--paper) }
     .manufacturing .split { margin-top: 24px }
     .clip { align-self: start; min-width: 0 }
@@ -71,7 +65,6 @@
     .use h2 { margin-bottom: 22px }
     .use ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0; padding: 0; list-style: none; text-align: center }
     .use li { border: 1px solid var(--line); padding: 12px 4px; font-weight: 700; font-size: clamp(13px, 2.5vw, 21px) }
-    .info { padding-bottom: 0 }
     .info table { width: 100%; margin-top: 20px; border-collapse: collapse; line-height: 1.55 }
     .info th, .info td { padding: 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top }
     .info th { width: 32%; color: var(--muted); font-weight: 400; padding-right: 12px }
@@ -81,10 +74,35 @@
     footer { text-align: center; background: var(--green); color: #fff9ec }
     footer p { margin-top: 12px }
     @media (max-width: 480px) {
-      .intro { grid-template-columns: 1fr }
-      .intro img { aspect-ratio: 5 / 3; object-position: 50% 42% }
       .pouch-display { grid-template-columns: .9fr 1.1fr }
     }
+
+    .facts { background: var(--paper); margin: 0; padding: 18px var(--gutter); border-bottom: 1px solid var(--line) }
+    .facts li { padding: 7px 3px }
+    .facts strong { color: var(--green); font-size: clamp(19px, 4.3vw, 35px); white-space: nowrap }
+    .facts span { color: var(--muted) }
+    .photo-led figure { margin-top: 22px }
+    .photo-led img { object-fit: cover }
+    .drink-photo { aspect-ratio: 4 / 5; object-position: 50% 38%; max-height: 650px }
+    .harvest-layout { align-items: center; margin-top: 24px }
+    .harvest-layout img { max-height: 530px; object-fit: cover }
+    .process-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 0; list-style: none; margin: 20px 0 0 }
+    .process-list li { background: #fff; padding: 10px 6px; text-align: center; border: 1px solid var(--line); font-weight: 700 }
+    .package-example { margin-top: 20px }
+    .package-example img { max-height: 560px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 48% }
+    .howto-icons { margin: 24px auto 0; max-width: 650px }
+    .use-scenes { margin-top: 20px }
+    .use-scenes img { aspect-ratio: 4 / 5; object-fit: cover }
+    .use figcaption, .scene-note { color: var(--muted) }
+    .scene-note { margin-top: 10px; font-size: clamp(13px, 2.1vw, 18px) }
+    .use .howto-icons + ul { margin-top: 14px }
+    .label-photo { margin: 20px 0 0 }
+    .label-photo img { max-height: 460px; object-fit: contain; background: var(--paper) }
+    .review { background: var(--paper) }
+    .review .section-copy { margin-bottom: 0 }
+    .info { padding-bottom: var(--space) }
+    .faq dt:first-child { margin-top: 0 }
+
   </style>
 </head>
 <body>
@@ -96,39 +114,55 @@
     <img src="juice_detail_assets_2026-11-24/pouch-pair.webp" width="1440" height="1029" alt="청송 얼음골 사과즙 파우치 두 포">
   </section>
 
-  <section class="intro split" aria-labelledby="ingredient-title">
-    <div>
-      <h2 id="ingredient-title">청송 얼음골 사과로 만들었습니다</h2>
-    </div>
+  <ul class="specs facts" aria-label="구매 전 확인할 상품 정보">
+    <li><strong>사과 100%</strong><span>청송 얼음골 사과</span></li>
+    <li><strong>50포</strong><span>한 상자</span></li>
+    <li><strong>무료배송</strong><span>기본 배송비</span></li>
+  </ul>
+
+  <section class="photo-led" aria-labelledby="drink-title">
+    <h2 id="drink-title">뜯어서, 바로 한 모금</h2>
+    <p class="section-copy">청송 얼음골 사과로 만든 사과즙을 한 포씩 담았습니다.</p>
     <figure>
-      <img src="juice_detail_assets_2026-11-24/apple-basket.webp" width="1024" height="1024" alt="바구니에 담은 빨간 사과">
-      <figcaption>사과 연출 이미지</figcaption>
+      <img class="drink-photo" src="juice_detail_assets_2026-11-15/sip.png" alt="사과즙 파우치를 들고 마시는 모델">
+      <figcaption>AI로 만든 음용 연출 이미지</figcaption>
     </figure>
   </section>
 
   <section class="orchard" aria-labelledby="orchard-title">
-    <h2 id="orchard-title">사과가 자라는 과수원</h2>
-    <p class="section-copy">과수원 전경부터 가지에 달린 사과, 수확한 사과까지.</p>
+    <h2 id="orchard-title">산지, 청송 얼음골</h2>
+    <p class="section-copy">사과가 자라는 청송 얼음골 과수원의 모습입니다.</p>
     <figure class="orchard-wide">
       <img src="juice_detail_assets_2026-11-24/orchard.webp" alt="산 아래 사과나무가 줄지어 있는 과수원 전경">
     </figure>
+  </section>
+
+  <section class="photo-led" aria-labelledby="growing-title">
+    <h2 id="growing-title">과수원에서 자라는 사과</h2>
     <figure class="branches">
-      <img src="juice_detail_assets_2026-11-24/apple-branches.webp" alt="가지 사이에 여러 알이 달린 사과를 가까이에서 본 모습">
+      <img src="juice_detail_assets_2026-11-24/apple-branches.webp" alt="가지에 달린 붉은 사과를 가까이에서 본 모습">
     </figure>
-    <div class="split orchard-details">
+  </section>
+
+  <section class="box" aria-labelledby="harvest-title">
+    <h2 id="harvest-title">즙이 되는 사과</h2>
+    <div class="split harvest-layout">
       <figure>
-        <img src="juice_detail_assets_2026-11-24/apples-on-tree.webp" alt="햇빛을 받으며 나무에 매달려 있는 붉은 사과">
+        <img src="juice_detail_assets_2026-11-24/apples-on-tree.webp" alt="햇빛을 받으며 나무에 달린 붉은 사과">
         <figcaption>나무에 달린 사과</figcaption>
       </figure>
       <figure>
-        <img src="juice_detail_assets_2026-11-24/harvest-crate.webp" alt="주황색 수확 상자에 담긴 사과">
-        <figcaption>수확 상자에 담긴 사과</figcaption>
+        <img src="juice_detail_assets_2026-11-24/harvest-crate.webp" alt="주황 수확 상자에 담긴 사과">
+        <figcaption>수확 상자에 모은 사과</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="manufacturing" aria-labelledby="process-title">
     <h2 id="process-title">사과즙 만드는 현장</h2>
+    <ul class="process-list" aria-label="원료부터 상품이 되기까지">
+      <li>청송 얼음골 사과</li><li>사과즙 제조</li><li>파우치 포장</li><li>한 상자 50포</li>
+    </ul>
     <div class="split">
       <figure class="clip">
         <video controls playsinline preload="metadata" poster="juice_detail_assets_2026-11-24/apples-on-conveyor.webp" aria-label="사과가 제조 설비를 지나는 영상" src="juice_detail_assets_2026-11-24/apples-on-conveyor.mp4"></video>
@@ -142,55 +176,85 @@
   </section>
 
   <section aria-labelledby="pouch-title">
-    <h2 id="pouch-title">한 번에 한 포</h2>
+    <h2 id="pouch-title">한 포, 120ml</h2>
     <div class="split pouch-display">
       <img src="juice_detail_assets_2026-11-24/single-pouch.webp" alt="청송 얼음골 사과즙 파우치 한 포의 앞면">
       <div>
         <h3>120ml</h3>
-        <p>한 포씩 낱개로<br>포장했습니다.</p>
+        <p>한 포씩 낱개 포장해 필요한 만큼 꺼내 마실 수 있습니다.</p>
       </div>
     </div>
   </section>
 
   <section class="box" aria-labelledby="box-title">
     <h2 id="box-title">한 상자에 50포</h2>
-    <figure class="box-photo">
-      <img src="juice_detail_assets_2026-11-24/pouch-group.webp" alt="나란히 놓인 개별 사과즙 파우치">
-    </figure>
     <ul class="specs">
       <li><strong>120ml</strong><span>한 포</span></li>
       <li><strong>50포</strong><span>한 상자</span></li>
       <li><strong>6L</strong><span>총 용량</span></li>
     </ul>
+    <figure class="box-photo">
+      <img src="juice_detail_assets_2026-11-24/pouch-group.webp" alt="나란히 놓인 실제 개별 사과즙 파우치">
+      <figcaption>실제 파우치</figcaption>
+    </figure>
+    <figure class="package-example">
+      <img src="juice_scene_04_box.png" alt="상자에서 사과즙 파우치 한 포를 꺼내는 장면">
+      <figcaption>AI로 만든 개봉 연출 이미지. 받아보는 상자와 포장 모습은 다를 수 있습니다.</figcaption>
+    </figure>
   </section>
 
   <section class="use" aria-labelledby="use-title">
-    <h2 id="use-title">이렇게 즐겨 보세요</h2>
+    <h2 id="use-title">이렇게 드세요</h2>
+    <img class="howto-icons" src="juice_detail_assets_2026-11-15/howto_icons.png" alt="뜯은 파우치와 컵, 냉장고로 보여주는 음용 방법">
     <ul>
       <li>뜯어서 바로</li>
       <li>컵에 따라</li>
       <li>차갑게 한 모금</li>
     </ul>
+    <div class="split use-scenes">
+      <figure>
+        <img src="juice_scene_01_bag.png" alt="가방에 파우치 한 포를 넣는 모습">
+        <figcaption>가방에 한 포</figcaption>
+      </figure>
+      <figure>
+        <img src="juice_scene_03_pour.png" alt="사과즙을 유리컵에 따르는 모습">
+        <figcaption>컵에 따라 한 잔</figcaption>
+      </figure>
+    </div>
+    <p class="scene-note">AI로 만든 음용·휴대 연출 이미지</p>
   </section>
 
   <section class="info" aria-labelledby="info-title">
-    <h2 id="info-title">상품 정보</h2>
+    <h2 id="info-title">제품 표시를 확인하세요</h2>
+    <figure class="label-photo">
+      <img src="juice_detail_assets_2026-11-24/pouch-label-front.webp" alt="인쇄 라벨 사진에서 제품명과 내용량이 보이는 파우치 앞면">
+      <figcaption>파우치 인쇄 라벨 사진. 보관법과 소비기한은 받아보신 제품 표기를 확인해 주세요.</figcaption>
+    </figure>
     <table>
       <tbody>
         <tr><th scope="row">제품명</th><td>청송얼음골 사과즙</td></tr>
         <tr><th scope="row">식품 유형</th><td>과·채주스</td></tr>
-        <tr><th scope="row">원재료</th><td>국내산 청송군 사과 100%</td></tr>
+        <tr><th scope="row">원재료</th><td>청송 얼음골 사과 100% (국내산)</td></tr>
         <tr><th scope="row">내용량</th><td>120ml × 50포 (총 6L)</td></tr>
+        <tr><th scope="row">제조원·영양정보</th><td>파우치 뒷면 제품 표시 참조</td></tr>
+        <tr><th scope="row">소비기한</th><td>개별 파우치의 날짜 표기 참조</td></tr>
       </tbody>
     </table>
+  </section>
+
+  <section class="review" aria-labelledby="review-title">
+    <h2 id="review-title">먼저 드신 분들의 후기</h2>
+    <p class="section-copy">이 상품의 구매 후기는 ‘리뷰’ 탭에서 보실 수 있습니다. 상품 상단에 있는 구매 후기 영상도 함께 확인해 보세요.</p>
   </section>
 
   <section class="info" aria-labelledby="delivery-title">
     <h2 id="delivery-title">배송 · 교환</h2>
     <table>
       <tbody>
-        <tr><th scope="row">배송</th><td>발송 일정과 지역별 배송 조건은 주문 화면에서 확인해 주세요.</td></tr>
-        <tr><th scope="row">파손·불량</th><td>받으신 상품에 문제가 있으면 주문 내역에서 교환·반품 안내를 확인해 주세요.</td></tr>
+        <tr><th scope="row">발송</th><td>평일 오전 11시까지 결제 완료 시 오늘출발. 실제 발송 예정일은 주문 화면에서 확인해 주세요.</td></tr>
+        <tr><th scope="row">배송비</th><td>기본 무료배송 · 제주·도서산간 추가 배송비 4,000원</td></tr>
+        <tr><th scope="row">파손·불량</th><td>포장과 제품 상태가 보이도록 사진을 찍고, 주문 내역이나 네이버 톡톡으로 문의해 주세요.</td></tr>
+        <tr><th scope="row">반품·교환</th><td>신청 방법과 사유별 배송비는 이 상품의 ‘반품/교환안내’에서 확인해 주세요.</td></tr>
       </tbody>
     </table>
   </section>
@@ -198,16 +262,23 @@
   <section class="faq" aria-labelledby="faq-title">
     <h2 id="faq-title">자주 묻는 질문</h2>
     <dl>
+      <dt>한 포는 얼마나 되나요?</dt>
+      <dd>한 포는 120ml이고 한 상자에 50포가 들어 있습니다.</dd>
       <dt>어떻게 보관하나요?</dt>
-      <dd>제품에 표시된 보관방법을 따라 주세요. 개봉한 파우치는 바로 드세요.</dd>
+      <dd>파우치에 표시된 보관 방법을 따라 주세요. 개봉 후에는 바로 드세요.</dd>
       <dt>소비기한은 어디에서 확인하나요?</dt>
-      <dd>받으신 제품의 포장에 표시된 날짜를 확인해 주세요.</dd>
+      <dd>받으신 개별 파우치의 날짜 표기를 확인해 주세요.</dd>
+      <dt>상자가 찌그러지거나 파우치가 샜어요.</dt>
+      <dd>제품과 상자 상태를 사진으로 남긴 뒤 주문 내역 또는 네이버 톡톡으로 알려주세요.</dd>
+      <dt>언제 받을 수 있나요?</dt>
+      <dd>주문 화면에서 주소에 따른 발송 예정일과 배송비를 확인할 수 있습니다.</dd>
     </dl>
   </section>
 
   <footer>
     <h2>삼형제농원</h2>
-    <p>청송사과즙 · 120ml × 50포</p>
+    <p>경북 청송 얼음골의 사과를 소개하는 삼형제농원입니다.</p>
+    <p>청송 얼음골 사과즙 · 120ml × 50포</p>
   </footer>
 </main>
 </body>
