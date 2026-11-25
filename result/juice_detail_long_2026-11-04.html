@@ -32,23 +32,10 @@
     h2 { font-size: clamp(30px, 6vw, 52px) }
     h3 { font-size: clamp(20px, 3.5vw, 31px) }
     .section-copy { margin: 14px 0 28px; color: var(--muted) }
-    .hero { padding-top: clamp(28px, 7vw, 68px); padding-bottom: 0; text-align: center }
+    .hero { padding-top: clamp(28px, 7vw, 68px); padding-bottom: 18px; text-align: center }
     .farm { margin-bottom: 8px; color: var(--green); font-weight: 700 }
     .hero-spec { margin-top: 10px; font-size: clamp(22px, 4.7vw, 39px); font-weight: 700 }
     .hero img { margin: clamp(16px, 3.6vw, 34px) auto 0 }
-    .offer {
-      display: flex;
-      justify-content: center;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 2px 14px;
-      margin: 0 calc(-1 * var(--gutter));
-      padding: 16px var(--gutter);
-      background: var(--red);
-      color: #fff;
-    }
-    .offer strong { font-size: clamp(25px, 5.5vw, 43px); line-height: 1.3 }
-    .offer span { font-weight: 700 }
     .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 3vw, 24px) }
     .intro { align-items: center; background: var(--paper) }
     .intro h2 { color: var(--red); font-size: clamp(30px, 5.1vw, 44px) }
@@ -75,14 +62,14 @@
     .pouch-display p { margin-top: 9px; color: var(--muted) }
     .box { background: var(--paper) }
     .box-photo { margin: 24px auto 0 }
-    .box-photo img { aspect-ratio: 1.59; object-fit: contain }
+    .box-photo img { aspect-ratio: 1200 / 542; object-fit: contain }
     .specs { display: grid; grid-template-columns: repeat(3, 1fr); margin: 28px 0 0; padding: 0; list-style: none }
     .specs li { text-align: center; padding: 4px }
     .specs li + li { border-left: 1px solid var(--line) }
     .specs strong { display: block; color: var(--red); font-size: clamp(23px, 5.5vw, 42px); line-height: 1.17 }
     .specs span { font-size: clamp(13px, 2.5vw, 21px) }
     .use { border-bottom: 1px solid var(--line) }
-    .use img { margin: 22px 0; aspect-ratio: 2; object-fit: cover; object-position: 50% 47% }
+    .use h2 { margin-bottom: 22px }
     .use ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0; padding: 0; list-style: none; text-align: center }
     .use li { border: 1px solid var(--line); padding: 12px 4px; font-weight: 700; font-size: clamp(13px, 2.5vw, 21px) }
     .info { padding-bottom: 0 }
@@ -107,13 +94,12 @@
     <p class="farm">청송 얼음골 · 삼형제농원</p>
     <h1 id="product-title">청송사과즙</h1>
     <p class="hero-spec">120ml × 50포</p>
-    <img src="juice_detail_assets_2026-11-24/product-box-pouches.webp" width="1440" height="992" alt="손잡이 달린 사과즙 상자와 앞에 놓인 파우치 두 포">
-    <div class="offer"><strong>29,900원</strong><span>무료배송</span></div>
+    <img src="juice_detail_assets_2026-11-24/pouch-pair.webp" width="1440" height="1029" alt="청송 얼음골 사과즙 파우치 두 포">
   </section>
 
   <section class="intro split" aria-labelledby="ingredient-title">
     <div>
-      <h2 id="ingredient-title">물을 더하지 않은<br>국내산 사과즙</h2>
+      <h2 id="ingredient-title">국내산 사과즙</h2>
       <p>청송 얼음골 사과로 만들었습니다.</p>
     </div>
     <figure>
@@ -171,7 +157,7 @@
   <section class="box" aria-labelledby="box-title">
     <h2 id="box-title">한 상자에 50포</h2>
     <figure class="box-photo">
-      <img src="juice_detail_assets_2026-11-24/closed-box.webp" alt="손잡이가 있는 닫힌 사과즙 상자와 파우치">
+      <img src="juice_detail_assets_2026-11-24/pouch-group.webp" alt="나란히 놓인 개별 사과즙 파우치">
     </figure>
     <ul class="specs">
       <li><strong>120ml</strong><span>한 포</span></li>
@@ -182,7 +168,6 @@
 
   <section class="use" aria-labelledby="use-title">
     <h2 id="use-title">이렇게 즐겨 보세요</h2>
-    <img src="juice_detail_assets_2026-11-24/pouch-group.webp" alt="나란히 놓인 개별 사과즙 파우치">
     <ul>
       <li>뜯어서 바로</li>
       <li>컵에 따라</li>
