@@ -6,103 +6,136 @@
   <title>청송 얼음골 사과즙 · 삼형제농원</title>
   <style>
     :root {
-      --paper: #fbf7ef;
-      --ink: #302719;
-      --red: #922e25;
-      --green: #293c2a;
-      --muted: #63574b;
-      --line: #e4d9cb;
-      --gutter: clamp(20px, 6.5vw, 58px);
-      --space: clamp(42px, 9vw, 84px);
+      --canvas: #fffdf9;
+      --ink: #3b2d27;
+      --accent: #983c32;
+      --muted: #6a564b;
+      --line: #eaded3;
+      --gutter: clamp(22px, 6.7vw, 65px);
+      --space: clamp(35px, 7.8vw, 74px);
+      --curve: clamp(14px, 3vw, 29px);
     }
     * { box-sizing: border-box }
     body {
       margin: 0;
-      background: #efebe4;
+      background: #f1ebe5;
       color: var(--ink);
-      font: 400 clamp(15px, 2.65vw, 23px)/1.65 "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      font: 400 clamp(15px, 2.45vw, 21px)/1.75 "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
       word-break: keep-all;
     }
-    main { max-width: 860px; min-width: 0; margin: auto; background: #fff }
+    main { max-width: 860px; min-width: 0; margin: auto; background: var(--canvas) }
     section, footer { padding: var(--space) var(--gutter) }
     img, video { display: block; width: 100%; height: auto }
     figure, p { margin: 0 }
-    h1, h2, h3 { margin: 0; letter-spacing: -.055em; line-height: 1.18 }
-    h1 { color: var(--red); font-size: clamp(30px, 7.5vw, 63px) }
-    h2 { font-size: clamp(30px, 6vw, 52px) }
-    h3 { font-size: clamp(20px, 3.5vw, 31px) }
-    .section-copy { margin: 14px 0 28px; color: var(--muted) }
-    .hero { padding-top: clamp(28px, 7vw, 68px); padding-bottom: 18px; text-align: center }
-    .farm { margin-bottom: 8px; color: var(--green); font-weight: 700 }
-    .hero-spec { margin-top: 10px; font-size: clamp(22px, 4.7vw, 39px); font-weight: 700 }
-    .hero img { margin: clamp(16px, 3.6vw, 34px) auto 0 }
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 3vw, 24px) }
-    figcaption { margin-top: 8px; font-size: clamp(13px, 2.1vw, 18px); line-height: 1.45 }
-    .orchard { background: var(--green); color: #fff9ec }
-    .orchard .section-copy { color: #e4e7d8 }
-    .orchard-wide { margin: 0 calc(-1 * var(--gutter)) }
-    .orchard-wide img { aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 67% }
-    .branches { margin-top: clamp(14px, 3.5vw, 28px) }
-    .branches img { aspect-ratio: 16 / 9; object-fit: cover }
-    .manufacturing { background: var(--paper) }
-    .manufacturing .split { margin-top: 24px }
-    .clip { align-self: start; min-width: 0 }
-    .clip video, .clip .still { aspect-ratio: 9 / 16; background: #242424; object-fit: cover }
-    .clip figcaption { color: var(--ink); font-size: clamp(13px, 2.4vw, 20px); font-weight: 700 }
-    .pouch-display { align-items: center; margin-top: clamp(20px, 4vw, 38px) }
-    .pouch-display img { max-height: 460px; object-fit: contain }
-    .pouch-display h3 { color: var(--red); font-size: clamp(25px, 6.5vw, 55px); white-space: nowrap }
-    .pouch-display p { margin-top: 9px; color: var(--muted) }
-    .box { background: var(--paper) }
-    .box-photo { margin: 24px auto 0 }
-    .box-photo img { aspect-ratio: 1200 / 542; object-fit: contain }
-    .specs { display: grid; grid-template-columns: repeat(3, 1fr); margin: 28px 0 0; padding: 0; list-style: none }
-    .specs li { text-align: center; padding: 4px }
-    .specs li + li { border-left: 1px solid var(--line) }
-    .specs strong { display: block; color: var(--red); font-size: clamp(23px, 5.5vw, 42px); line-height: 1.17 }
-    .specs span { font-size: clamp(13px, 2.5vw, 21px) }
-    .use { border-bottom: 1px solid var(--line) }
-    .use h2 { margin-bottom: 22px }
-    .use ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0; padding: 0; list-style: none; text-align: center }
-    .use li { border: 1px solid var(--line); padding: 12px 4px; font-weight: 700; font-size: clamp(13px, 2.5vw, 21px) }
-    .info table { width: 100%; margin-top: 20px; border-collapse: collapse; line-height: 1.55 }
-    .info th, .info td { padding: 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top }
-    .info th { width: 32%; color: var(--muted); font-weight: 400; padding-right: 12px }
-    .faq dl { margin: 24px 0 0 }
-    .faq dt { margin-top: 18px; font-weight: 700 }
-    .faq dd { margin: 3px 0 0; color: var(--muted) }
-    footer { text-align: center; background: var(--green); color: #fff9ec }
-    footer p { margin-top: 12px }
-    @media (max-width: 480px) {
-      .pouch-display { grid-template-columns: .9fr 1.1fr }
+    h1, h2, h3 { margin: 0; letter-spacing: -.025em; line-height: 1.35; font-weight: 590 }
+    h1 { color: var(--accent); font-size: clamp(28px, 7.45vw, 61px); font-weight: 650 }
+    h2 { font-size: clamp(24px, 5.65vw, 47px) }
+    h3 { font-size: clamp(20px, 3.5vw, 30px) }
+    .section-copy { margin: 10px 0 23px; color: var(--muted) }
+    .hero {
+      padding-top: clamp(34px, 8vw, 76px);
+      padding-bottom: 0;
+      text-align: center;
+      background: linear-gradient(#f8ede2, var(--canvas) 82%);
     }
-
-    .facts { background: var(--paper); margin: 0; padding: 18px var(--gutter); border-bottom: 1px solid var(--line) }
-    .facts li { padding: 7px 3px }
-    .facts strong { color: var(--green); font-size: clamp(19px, 4.3vw, 35px); white-space: nowrap }
-    .facts span { color: var(--muted) }
+    .farm { margin-bottom: 8px; font-weight: 550 }
+    .hero-spec { margin-top: 7px; color: var(--muted); font-size: clamp(18px, 4vw, 33px); font-weight: 500 }
+    .hero img {
+      width: min(100%, 690px);
+      margin: clamp(16px, 3.8vw, 35px) auto 0;
+      border-radius: var(--curve);
+    }
+    .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 3vw, 24px) }
+    figcaption { margin-top: 9px; color: var(--muted); font-size: clamp(13px, 2.1vw, 18px); line-height: 1.55 }
     .photo-led figure { margin-top: 22px }
-    .photo-led img { object-fit: cover }
+    .photo-led img, .orchard img, .harvest-layout img, .package-example img, .use-scenes img {
+      border-radius: var(--curve);
+      object-fit: cover;
+    }
     .drink-photo { aspect-ratio: 4 / 5; object-position: 50% 38%; max-height: 650px }
-    .harvest-layout { align-items: center; margin-top: 24px }
-    .harvest-layout img { max-height: 530px; object-fit: cover }
-    .process-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 0; list-style: none; margin: 20px 0 0 }
-    .process-list li { background: #fff; padding: 10px 6px; text-align: center; border: 1px solid var(--line); font-weight: 700 }
-    .package-example { margin-top: 20px }
-    .package-example img { max-height: 560px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 48% }
-    .howto-icons { margin: 24px auto 0; max-width: 650px }
-    .use-scenes { margin-top: 20px }
-    .use-scenes img { aspect-ratio: 4 / 5; object-fit: cover }
-    .use figcaption { color: var(--muted) }
+    .orchard {
+      padding-bottom: 0;
+      text-align: center;
+      background: linear-gradient(transparent, #fcf3e7 36%, #fcf3e7 72%, transparent);
+    }
+    .orchard-wide { margin: 0 calc(-.38 * var(--gutter)) }
+    .orchard-wide img { aspect-ratio: 16 / 10; object-position: 50% 67% }
+    .branches img { aspect-ratio: 16 / 9 }
+    .harvest-layout { align-items: start; margin-top: 22px }
+    .harvest-layout img { aspect-ratio: 4 / 5; max-height: 530px }
+    .manufacturing { text-align: center }
+    .manufacturing .split { margin-top: 24px }
+    .process-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 11px;
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: clamp(13px, 2.2vw, 19px);
+    }
+    .process-list li + li::before { content: "·"; margin-right: 11px; color: var(--accent) }
+    .clip { align-self: start; min-width: 0 }
+    .clip video, .clip .still { aspect-ratio: 9 / 16; border-radius: var(--curve); background: #302621; object-fit: cover }
+    .clip figcaption { font-weight: 500 }
+    .pouch-display { align-items: center; margin-top: clamp(16px, 3.8vw, 32px) }
+    .pouch-display img { max-height: 460px; object-fit: contain }
+    .pouch-display h3 { color: var(--accent); font-size: clamp(24px, 6vw, 48px) }
+    .pouch-display p { margin-top: 8px; color: var(--muted) }
+    .box-photo, .package-example { margin-top: 23px }
+    .box-photo img { aspect-ratio: 1200 / 542; object-fit: contain; border-radius: var(--curve) }
+    .package-example img { max-height: 560px; aspect-ratio: 4 / 5; object-position: center 48% }
+    .specs, .use ul {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin: 20px 0 0;
+      padding: 0;
+      list-style: none;
+      text-align: center;
+    }
+    .specs li { padding: 4px 0 }
+    .specs strong {
+      display: block;
+      color: var(--accent);
+      font-size: clamp(20px, 5vw, 39px);
+      line-height: 1.4;
+      font-weight: 580;
+    }
+    .specs span { display: block; color: var(--muted); font-size: clamp(12px, 2.35vw, 18px) }
+    .facts { margin: 0; padding: clamp(17px, 4vw, 30px) var(--gutter) 0 }
+    .facts strong { font-size: clamp(17px, 4.1vw, 33px); white-space: nowrap }
+    .use h2, .box[aria-labelledby="box-title"] h2 { text-align: center }
+    .use ul { margin-top: 12px }
+    .use li { padding: 0 1px; font-weight: 520; font-size: clamp(12px, 2.4vw, 19px) }
+    .howto-icons { width: min(100%, 650px); margin: 20px auto 0 }
+    .use-scenes { margin-top: 24px }
+    .use-scenes img { aspect-ratio: 4 / 5 }
     .ai-caption { margin: 8px 0 0; color: var(--muted); font-size: 11px; line-height: 1.45 }
-    .use .howto-icons + ul { margin-top: 14px }
-    .label-photo { margin: 20px 0 0 }
-    .label-photo img { max-height: 460px; object-fit: contain; background: var(--paper) }
-    .review { background: var(--paper) }
-    .review .section-copy { margin-bottom: 0 }
-    .info { padding-bottom: var(--space) }
+    .info table { width: 100%; margin-top: 18px; border-collapse: collapse; line-height: 1.65 }
+    .info th, .info td { padding: 11px 0; text-align: left; vertical-align: top }
+    .info tr + tr { border-top: 1px solid var(--line) }
+    .info th { width: 32%; padding-right: 12px; color: var(--muted); font-weight: 480 }
+    .label-photo { margin-top: 20px }
+    .label-photo img { max-height: 460px; object-fit: contain }
+    .review { text-align: center; background: linear-gradient(transparent, #fbf0e3, transparent) }
+    .review .section-copy { max-width: 30em; margin: 10px auto 0 }
+    .faq dl { margin: 20px 0 0 }
+    .faq dt { margin-top: 17px; font-weight: 570 }
     .faq dt:first-child { margin-top: 0 }
-
+    .faq dd { margin: 3px 0 0; color: var(--muted) }
+    footer {
+      text-align: center;
+      background: linear-gradient(var(--canvas), #f7e9dc);
+      color: var(--muted);
+    }
+    footer h2 { color: var(--accent) }
+    footer p { margin-top: 8px }
+    @media (max-width: 480px) {
+      .pouch-display { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) }
+    }
   </style>
 </head>
 <body>
@@ -130,22 +163,22 @@
   </section>
 
   <section class="orchard" aria-labelledby="orchard-title">
-    <h2 id="orchard-title">산지, 청송 얼음골</h2>
-    <p class="section-copy">사과가 자라는 청송 얼음골 과수원의 모습입니다.</p>
+    <h2 id="orchard-title">사과가 자라는 청송 얼음골</h2>
+    <p class="section-copy">산 아래 펼쳐진 청송 얼음골의 사과 과수원입니다.</p>
     <figure class="orchard-wide">
       <img src="juice_detail_assets_2026-11-24/orchard.webp" alt="산 아래 사과나무가 줄지어 있는 과수원 전경">
     </figure>
   </section>
 
   <section class="photo-led" aria-labelledby="growing-title">
-    <h2 id="growing-title">과수원에서 자라는 사과</h2>
+    <h2 id="growing-title">가지마다 붉게 익어가는 사과</h2>
     <figure class="branches">
       <img src="juice_detail_assets_2026-11-24/apple-branches.webp" alt="가지에 달린 붉은 사과를 가까이에서 본 모습">
     </figure>
   </section>
 
   <section class="box" aria-labelledby="harvest-title">
-    <h2 id="harvest-title">즙이 되는 사과</h2>
+    <h2 id="harvest-title">수확한 사과를 한곳에</h2>
     <div class="split harvest-layout">
       <figure>
         <img src="juice_detail_assets_2026-11-24/apples-on-tree.webp" alt="햇빛을 받으며 나무에 달린 붉은 사과">
@@ -159,7 +192,7 @@
   </section>
 
   <section class="manufacturing" aria-labelledby="process-title">
-    <h2 id="process-title">사과즙 만드는 현장</h2>
+    <h2 id="process-title">사과즙이 만들어지는 과정</h2>
     <ul class="process-list" aria-label="원료부터 상품이 되기까지">
       <li>청송 얼음골 사과</li><li>사과즙 제조</li><li>파우치 포장</li><li>한 상자 50포</li>
     </ul>
@@ -225,7 +258,7 @@
   </section>
 
   <section class="info" aria-labelledby="info-title">
-    <h2 id="info-title">제품 표시를 확인하세요</h2>
+    <h2 id="info-title">제품과 원재료 안내</h2>
     <figure class="label-photo">
       <img src="juice_detail_assets_2026-11-24/pouch-label-front.webp" alt="인쇄 라벨 사진에서 제품명과 내용량이 보이는 파우치 앞면">
       <figcaption>파우치 인쇄 라벨 사진. 보관법과 소비기한은 받아보신 제품 표기를 확인해 주세요.</figcaption>
