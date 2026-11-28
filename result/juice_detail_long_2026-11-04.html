@@ -41,10 +41,11 @@
     .farm { margin-bottom: 8px; font-weight: 550 }
     .hero-spec { margin-top: 7px; color: var(--muted); font-size: clamp(18px, 4vw, 33px); font-weight: 500 }
     .hero img {
-      width: min(100%, 690px);
+      width: clamp(158px, 45vw, 340px);
       margin: clamp(16px, 3.8vw, 35px) auto 0;
       border-radius: var(--curve);
     }
+    .hero-serve { margin-top: 18px; color: var(--accent); font-weight: 600 }
     .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 3vw, 24px) }
     figcaption { margin-top: 9px; color: var(--muted); font-size: clamp(13px, 2.1vw, 18px); line-height: 1.55 }
     .photo-led figure { margin-top: 22px }
@@ -64,7 +65,7 @@
     .harvest-layout { align-items: start; margin-top: 22px }
     .harvest-layout img { aspect-ratio: 4 / 5; max-height: 530px }
     .manufacturing { text-align: center }
-    .manufacturing .split { margin-top: 24px }
+    .manufacturing .split { grid-template-columns: minmax(0, 1fr); gap: 32px; width: min(100%, 540px); margin: 24px auto 0 }
     .process-list {
       display: flex;
       flex-wrap: wrap;
@@ -78,7 +79,7 @@
     }
     .process-list li + li::before { content: "·"; margin-right: 11px; color: var(--accent) }
     .clip { align-self: start; min-width: 0 }
-    .clip video, .clip .still { aspect-ratio: 9 / 16; border-radius: var(--curve); background: #302621; object-fit: cover }
+    .clip video, .clip .still { aspect-ratio: 9 / 16; border-radius: var(--curve); background: #302621; object-fit: contain }
     .clip figcaption { font-weight: 500 }
     .pouch-display { align-items: center; margin-top: clamp(16px, 3.8vw, 32px) }
     .pouch-display img { max-height: 460px; object-fit: contain }
@@ -144,7 +145,9 @@
     <p class="farm">삼형제농원</p>
     <h1 id="product-title">청송 얼음골 사과즙</h1>
     <p class="hero-spec">120ml × 50포</p>
-    <img src="juice_detail_assets_2026-11-24/pouch-pair.webp" width="1440" height="1029" alt="청송 얼음골 사과즙 파우치 두 포">
+    <img src="juice_detail_assets_2026-11-24/single-pouch.webp" width="745" height="1200" alt="청송 얼음골 사과즙 실물 파우치 한 포">
+    <p class="hero-serve">이렇게 드실 수 있어요!</p>
+    <p>윗모서리를 뜯어 컵에 따라 보세요.</p>
   </section>
 
   <ul class="specs facts" aria-label="구매 전 확인할 상품 정보">
@@ -277,7 +280,7 @@
 
   <section class="review" aria-labelledby="review-title">
     <h2 id="review-title">먼저 드신 분들의 후기</h2>
-    <p class="section-copy">이 상품의 구매 후기는 ‘리뷰’ 탭에서 보실 수 있습니다. 상품 상단에 있는 구매 후기 영상도 함께 확인해 보세요.</p>
+    <p class="section-copy">이 상품의 구매 후기는 ‘리뷰’ 탭에서 보실 수 있습니다.</p>
   </section>
 
   <section class="info" aria-labelledby="delivery-title">
