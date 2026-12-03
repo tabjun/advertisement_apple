@@ -166,6 +166,13 @@
     "note": "이전 주 CTR 자체가 클릭 4~6건에서 나온 값이라 기준도 불확실. Fisher 검정은 두 주를 같은 무게로 비교한 참고치."
   },
   "phase_from_overlaps": {
+    "verification_2026_12_04": {
+      "request": 157,
+      "hypothesis_11_28_status": "검증 대기",
+      "reason": "지정 Chrome 브라우저 접근 호스트 사용 불가로 일별 매체 원자료와 11/21~27 소재 합계를 재조회하지 못함. 수용·부분수용·기각을 판단할 근거가 없음.",
+      "daily_media_csv": "미확보",
+      "query_by_media_csv": "미확보"
+    },
     "clicks_11_26_27": [
       5,
       6
