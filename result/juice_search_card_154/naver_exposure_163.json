@@ -1,0 +1,378 @@
+{
+  "request": 163,
+  "period": "2026-11-24~2026-12-03",
+  "mobile_search_by_media": {
+    "네이버 검색탭 - 모바일": {
+      "impressions": 42,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 5.5
+    },
+    "네이버 쇼핑 - 모바일": {
+      "impressions": 81,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 9.26
+    },
+    "네이버 통합검색 - 모바일": {
+      "impressions": 282,
+      "clicks": 1,
+      "ctr_pct": 0.35,
+      "rank_w": 5.75
+    },
+    "네이버 통합검색 추천-모바일": {
+      "impressions": 18,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 4.41
+    },
+    "네이버플러스 스토어 - 모바일": {
+      "impressions": 114,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 8.85
+    },
+    "다음-모바일": {
+      "impressions": 30,
+      "clicks": 1,
+      "ctr_pct": 3.33,
+      "rank_w": 5.64
+    },
+    "당근마켓-모바일": {
+      "impressions": 1619,
+      "clicks": 7,
+      "ctr_pct": 0.43,
+      "rank_w": 3.22
+    },
+    "쇼핑하우-모바일": {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 5.51
+    },
+    "에누리-모바일": {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 5.0
+    },
+    "폴센트-모바일": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 20.0
+    }
+  },
+  "mobile_청송사과즙_by_media": {
+    "네이버 검색탭 - 모바일": {
+      "impressions": 9,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 1.0
+    },
+    "네이버 쇼핑 - 모바일": {
+      "impressions": 11,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 10.91
+    },
+    "네이버 통합검색 - 모바일": {
+      "impressions": 35,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 9.98
+    },
+    "네이버플러스 스토어 - 모바일": {
+      "impressions": 68,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 9.44
+    },
+    "당근마켓-모바일": {
+      "impressions": 1561,
+      "clicks": 7,
+      "ctr_pct": 0.45,
+      "rank_w": 3.18
+    },
+    "쇼핑하우-모바일": {
+      "impressions": 7,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 4.16
+    },
+    "에누리-모바일": {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 7.0
+    },
+    "네이버 통합검색 추천-모바일": {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 5.38
+    },
+    "다음-모바일": {
+      "impressions": 5,
+      "clicks": 0,
+      "ctr_pct": 0.0,
+      "rank_w": 7.2
+    }
+  },
+  "split": {
+    "naver_integrated_m": {
+      "all_queries": {
+        "impressions": 282,
+        "clicks": 1,
+        "ctr_pct": 0.35,
+        "rank_w": 5.75
+      },
+      "query_청송사과즙": {
+        "impressions": 35,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 9.98
+      },
+      "other_queries": {
+        "impressions": 247,
+        "clicks": 1,
+        "ctr_pct": 0.4,
+        "rank_w": 5.15
+      },
+      "share_청송사과즙_pct": 12.4
+    },
+    "naver_self_mobile_search": {
+      "all_queries": {
+        "impressions": 537,
+        "clicks": 1,
+        "ctr_pct": 0.19,
+        "rank_w": 6.87
+      },
+      "query_청송사과즙": {
+        "impressions": 131,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 8.88
+      },
+      "other_queries": {
+        "impressions": 406,
+        "clicks": 1,
+        "ctr_pct": 0.25,
+        "rank_w": 6.22
+      },
+      "share_청송사과즙_pct": 24.4
+    },
+    "carrot_m": {
+      "all_queries": {
+        "impressions": 1619,
+        "clicks": 7,
+        "ctr_pct": 0.43,
+        "rank_w": 3.22
+      },
+      "query_청송사과즙": {
+        "impressions": 1561,
+        "clicks": 7,
+        "ctr_pct": 0.45,
+        "rank_w": 3.18
+      },
+      "other_queries": {
+        "impressions": 58,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 4.3
+      },
+      "share_청송사과즙_pct": 96.4
+    }
+  },
+  "daily_naver_integrated": [
+    {
+      "date": "2026-11-24",
+      "all": {
+        "impressions": 11,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 7.7
+      },
+      "q": {
+        "impressions": 3,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 10.3
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "all": {
+        "impressions": 11,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 6.8
+      },
+      "q": null
+    },
+    {
+      "date": "2026-11-26",
+      "all": {
+        "impressions": 13,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 7.0
+      },
+      "q": {
+        "impressions": 2,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 12.5
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "all": {
+        "impressions": 6,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 9.2
+      },
+      "q": {
+        "impressions": 3,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 10.3
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "all": {
+        "impressions": 18,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 7.2
+      },
+      "q": {
+        "impressions": 2,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 11.0
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "all": {
+        "impressions": 37,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 6.4
+      },
+      "q": {
+        "impressions": 4,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 11.0
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "all": {
+        "impressions": 44,
+        "clicks": 1,
+        "ctr_pct": 2.27,
+        "rank_w": 4.7
+      },
+      "q": {
+        "impressions": 4,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 11.0
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "all": {
+        "impressions": 32,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 4.3
+      },
+      "q": {
+        "impressions": 4,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 8.8
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "all": {
+        "impressions": 68,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 5.2
+      },
+      "q": {
+        "impressions": 8,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 8.8
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "all": {
+        "impressions": 42,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 6.0
+      },
+      "q": {
+        "impressions": 5,
+        "clicks": 0,
+        "ctr_pct": 0.0,
+        "rank_w": 9.4
+      }
+    }
+  ],
+  "sample": {
+    "q_integrated_35": {
+      "upper95_ctr_pct": 8.2,
+      "p_zero_if_ctr_1pct": 0.703,
+      "p_zero_if_ctr_3pct": 0.344,
+      "p_zero_if_ctr_4_08pct": 0.233
+    },
+    "q_naver_self_131": {
+      "upper95_ctr_pct": 2.3,
+      "p_zero_if_ctr_2_86pct": 0.022
+    },
+    "integrated_all_282_1": {
+      "wilson95_pct": [
+        0.06,
+        1.98
+      ]
+    },
+    "naver_self_all": {
+      "impressions": 537,
+      "clicks": 1
+    },
+    "note": "0클릭 35회는 CTR 8%대까지도 배제하지 못해 카드 성능 판단에 쓸 수 없다."
+  },
+  "demand_reference": {
+    "keyword_tool_청송사과즙_mobile_month": 630,
+    "approx_10day_mobile": 210,
+    "integrated_q_impressions_10day": 35,
+    "approx_share_of_mobile_searches_pct": 17,
+    "caveat": "키워드도구 값은 10월 조회·월간 통합검색 기준, 광고 노출은 11/24~12/3. 같은 검색에서 광고가 여러 번 표시될 수 있어 비율은 규모 감각용"
+  },
+  "previous_records": {
+    "source": "#161 재조회 기록(별도 기간 조회, 원자료 CSV 없음)",
+    "naver_self_11_19_23": [
+      210,
+      6
+    ],
+    "naver_integrated_11_19_23": [
+      98,
+      4
+    ],
+    "weekly_integrated_rank_11_19_25": 6.59,
+    "weekly_integrated_rank_11_26_12_2": 5.55
+  },
+  "query_history_gap": "11/19~23 검색어×매체 원자료 없음 → 당시 6클릭이 어떤 검색어·순위였는지 미확인"
+}
