@@ -221,6 +221,163 @@
     },
     "caveat": "화면 기록의 7일 합계를 겹쳐 푼 범위이며 전 매체 합계다. A(11/21~27 1,868회)가 #149의 다른 기간 값과 같은 숫자라 원 화면 재확인 전에는 가설로만 쓴다."
   },
+  "recheck_2026_12_04": {
+    "request": [
+      160,
+      161
+    ],
+    "checked_on": "2026-12-04",
+    "source": "네이버애즈 일별 매체 보고서, 검색어 보고서 및 동일 소재",
+    "range": [
+      "2026-11-24",
+      "2026-12-03"
+    ],
+    "media_csv": "daily_media_1124_1203.csv",
+    "query_csv": "query_by_media_1124_1203.csv",
+    "media_rows": 149,
+    "query_rows": 62,
+    "media_total": {
+      "impressions": 2456,
+      "clicks": 11,
+      "cost_krw": 932,
+      "purchase_conversions": 0
+    },
+    "search_total": {
+      "impressions": 2282,
+      "clicks": 9
+    },
+    "daily_naver_mobile_columns": [
+      "date",
+      "integrated_impressions",
+      "integrated_clicks",
+      "naver_impressions",
+      "naver_clicks"
+    ],
+    "daily_naver_mobile": [
+      [
+        "2026-11-24",
+        11,
+        0,
+        36,
+        0
+      ],
+      [
+        "2026-11-25",
+        11,
+        0,
+        36,
+        0
+      ],
+      [
+        "2026-11-26",
+        13,
+        0,
+        39,
+        0
+      ],
+      [
+        "2026-11-27",
+        6,
+        0,
+        23,
+        0
+      ],
+      [
+        "2026-11-28",
+        18,
+        0,
+        54,
+        0
+      ],
+      [
+        "2026-11-29",
+        37,
+        0,
+        60,
+        0
+      ],
+      [
+        "2026-11-30",
+        44,
+        1,
+        61,
+        1
+      ],
+      [
+        "2026-12-01",
+        32,
+        0,
+        63,
+        0
+      ],
+      [
+        "2026-12-02",
+        68,
+        0,
+        101,
+        0
+      ],
+      [
+        "2026-12-03",
+        42,
+        0,
+        64,
+        0
+      ]
+    ],
+    "before_range": {
+      "from": "2026-11-19",
+      "through": "2026-11-23",
+      "integrated_impressions": 98,
+      "integrated_clicks": 4,
+      "naver_impressions": 210,
+      "naver_clicks": 6
+    },
+    "hypothesis_11_28_status": "기각(네이버 모바일 검색의 하락 시작일 가설)",
+    "all_placements_1126_1127": {
+      "impressions": 886,
+      "clicks": 6
+    },
+    "all_placements_1128_1130": {
+      "impressions": 514,
+      "clicks": 1
+    },
+    "first_observed_day_of_zero_click_run": "2026-11-24",
+    "confirmed_onset": null,
+    "cause_confirmed": false,
+    "reason": "네이버 자체 모바일 검색은 11/24~27 134회·0클릭, 11/28~30 175회·1클릭, 12/1~3 228회·0클릭. 두 변경일 전부터 무클릭이 관찰됐다. 지면별 실노출 시각과 클릭 표본 제약으로 정확한 시작일 및 원인은 미확인.",
+    "rechecked_1121_1127": {
+      "impressions": 1868,
+      "clicks": 14,
+      "ctr_pct": 0.75,
+      "cost_krw": 1105,
+      "purchase_conversions": 0,
+      "scope": "동일 소재 전체"
+    },
+    "query_summary": {
+      "search_term": "청송사과즙",
+      "impressions": 1728,
+      "clicks": 7,
+      "naver_mobile_impressions": 131,
+      "naver_mobile_clicks": 0,
+      "naver_integrated_mobile_impressions": 35,
+      "naver_integrated_mobile_clicks": 0,
+      "naver_integrated_mobile_avg_rank": 9.98,
+      "carrot_mobile_impressions": 1561,
+      "carrot_mobile_clicks": 7,
+      "carrot_mobile_avg_rank": 3.18
+    },
+    "creative": {
+      "title": "청송 얼음골 사과즙 50포",
+      "photo": "흰 배경 실물 파우치 한 포",
+      "ad_only_image": "미등록",
+      "title_limit_live": 25,
+      "title_limit_linked_guide": 25,
+      "title_limit_faq_1038": 15,
+      "photo_p1_registration": "미확정",
+      "photo_p1_reason": "FAQ 1037에 여백·그림자의 직접 허용 규정이 없고 효과를 추가한 이미지를 제한한다."
+    }
+  },
   "change_log": [
     {
       "date": "2026-11-28",
