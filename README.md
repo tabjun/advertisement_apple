@@ -33,6 +33,7 @@
 | 자료 | 내용 |
 |---|---|
 | [검색 카드 개선 사례와 이력서·포트폴리오 문구](result/juice_click_case_study_2026-11-29.md) | 공개 광고 카드 11개 비교, 대표사진·제목 후보, CTR과 구매 검증 절차 |
+| [검색 카드 진입 구간 재집계와 다음 실험 (12/3)](result/juice_search_card_entry_2026-12-03.md) | 최근 CTR 하락을 지면 구성/같은 지면 CTR로 분해, 변경 시점 구간 추정, 대표사진·제목 후보, 사진 한 요소 실험 기준 |
 | [종합 분석 보고서](result/juice_followup_report_2026-11-16.md) | 데이터 품질, 기기×지면, 검색어, 최신 광고·방문·주문, 전후 관찰의 해석 |
 | [모바일 우선 전략 그래프](result/portfolio_mobile_priority_2026-11-22/mobile_priority.png) · [SVG](result/portfolio_mobile_priority_2026-11-22/mobile_priority.svg) | 노출·클릭 분모를 표시한 포트폴리오용 그래프 |
 | [광고 카드+상세 첫 화면](result/juice_page_layout_2026-11-04.png) | 모바일에서 제품·규격·구성을 전달하는 시안 |

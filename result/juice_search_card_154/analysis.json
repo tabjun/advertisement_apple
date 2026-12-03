@@ -1,0 +1,239 @@
+{
+  "request": 154,
+  "generated": "2026-12-03",
+  "raw_11_9_15": {
+    "total": [
+      489.0,
+      0.0
+    ],
+    "search": [
+      417.0,
+      0.0
+    ],
+    "by_channel_device": {
+      "검색|PC": [
+        70.0,
+        0.0
+      ],
+      "검색|모바일": [
+        347.0,
+        0.0
+      ],
+      "콘텐츠|모바일": [
+        65.0,
+        0.0
+      ],
+      "콘텐츠|PC": [
+        7.0,
+        0.0
+      ]
+    },
+    "top_queries": [
+      [
+        "청송사과즙",
+        135.0
+      ],
+      [
+        "얼음골사과즙",
+        55.0
+      ],
+      [
+        "삼이네농원",
+        28.0
+      ],
+      [
+        "얼음골사과",
+        26.0
+      ],
+      [
+        "얼음골신씨농장",
+        24.0
+      ],
+      [
+        "청송사과즙50포",
+        20.0
+      ],
+      [
+        "삼형제농장",
+        13.0
+      ],
+      [
+        "사과하나",
+        12.0
+      ]
+    ]
+  },
+  "weekly_media": [
+    {
+      "key": "naver_integrated_m",
+      "label": "네이버 모바일 통합검색",
+      "prev_imp": 120,
+      "prev_clk": 4,
+      "prev_ctr_pct": 3.33,
+      "recent_imp": 218,
+      "recent_clk": 1,
+      "recent_ctr_pct": 0.46,
+      "prev_share_pct": 11.1,
+      "recent_share_pct": 13.5,
+      "expected_clicks_at_prev_ctr": 7.27,
+      "gap": -6.27
+    },
+    {
+      "key": "naver_shop_plus_m",
+      "label": "네이버 쇼핑·플러스 모바일",
+      "prev_imp": 109,
+      "prev_clk": 0,
+      "prev_ctr_pct": 0.0,
+      "recent_imp": 141,
+      "recent_clk": 0,
+      "recent_ctr_pct": 0.0,
+      "prev_share_pct": 10.1,
+      "recent_share_pct": 8.7,
+      "expected_clicks_at_prev_ctr": 0.0,
+      "gap": 0.0
+    },
+    {
+      "key": "carrot_m",
+      "label": "당근마켓 모바일",
+      "prev_imp": 707,
+      "prev_clk": 3,
+      "prev_ctr_pct": 0.42,
+      "recent_imp": 1130,
+      "recent_clk": 5,
+      "recent_ctr_pct": 0.44,
+      "prev_share_pct": 65.5,
+      "recent_share_pct": 70.0,
+      "expected_clicks_at_prev_ctr": 4.79,
+      "gap": 0.21
+    },
+    {
+      "key": "naver_other_m",
+      "label": "네이버 모바일 기타",
+      "prev_imp": 53,
+      "prev_clk": 2,
+      "prev_ctr_pct": 3.77,
+      "recent_imp": 42,
+      "recent_clk": 0,
+      "recent_ctr_pct": 0.0,
+      "prev_share_pct": 4.9,
+      "recent_share_pct": 2.6,
+      "expected_clicks_at_prev_ctr": 1.58,
+      "gap": -1.58
+    },
+    {
+      "key": "external_other_m",
+      "label": "기타 외부 모바일",
+      "prev_imp": 33,
+      "prev_clk": 0,
+      "prev_ctr_pct": 0.0,
+      "recent_imp": 26,
+      "recent_clk": 1,
+      "recent_ctr_pct": 3.85,
+      "prev_share_pct": 3.1,
+      "recent_share_pct": 1.6,
+      "expected_clicks_at_prev_ctr": 0.0,
+      "gap": 1.0
+    },
+    {
+      "key": "pc_search",
+      "label": "PC 검색",
+      "prev_imp": 58,
+      "prev_clk": 0,
+      "prev_ctr_pct": 0.0,
+      "recent_imp": 57,
+      "recent_clk": 0,
+      "recent_ctr_pct": 0.0,
+      "prev_share_pct": 5.4,
+      "recent_share_pct": 3.5,
+      "expected_clicks_at_prev_ctr": 0.0,
+      "gap": 0.0
+    }
+  ],
+  "decomposition": {
+    "prev_ctr_pct": 0.833,
+    "recent_ctr_pct": 0.434,
+    "ctr_if_only_mix_changed_pct": 0.845,
+    "mix_effect_pp": 0.012,
+    "within_media_effect_pp": -0.411,
+    "expected_search_clicks": 13.64,
+    "actual_search_clicks": 7
+  },
+  "tests": {
+    "integrated_poisson_P_le_1_if_prev_ctr": 0.0058,
+    "integrated_fisher_two_sided": 0.056,
+    "naver_self_fisher_two_sided": 0.022,
+    "carrot_fisher_two_sided": 1.0,
+    "note": "이전 주 CTR 자체가 클릭 4~6건에서 나온 값이라 기준도 불확실. Fisher 검정은 두 주를 같은 무게로 비교한 참고치."
+  },
+  "phase_from_overlaps": {
+    "clicks_11_26_27": [
+      5,
+      6
+    ],
+    "clicks_11_28_30": [
+      1,
+      2
+    ],
+    "clicks_12_1_2": [
+      2,
+      3
+    ],
+    "impression_bounds": {
+      "i_11_26_27": [
+        746,
+        1070.0
+      ],
+      "i_11_28_30": [
+        463.0,
+        704
+      ],
+      "i_12_1_2": [
+        297,
+        538.0
+      ],
+      "a_prime_min": 83,
+      "a_plus_b_prime_max": 324.0
+    },
+    "ctr_range_pct": {
+      "old_photo_11_26_27": [
+        0.47,
+        0.8
+      ],
+      "new_photo_11_28_30": [
+        0.14,
+        0.43
+      ],
+      "new_photo_title_12_1_2": [
+        0.37,
+        1.01
+      ]
+    },
+    "reference_prev_weeks": {
+      "w_11_19_25": 0.8,
+      "w_11_21_27": 0.75
+    },
+    "caveat": "화면 기록의 7일 합계를 겹쳐 푼 범위이며 전 매체 합계다. A(11/21~27 1,868회)가 #149의 다른 기간 값과 같은 숫자라 원 화면 재확인 전에는 가설로만 쓴다."
+  },
+  "change_log": [
+    {
+      "date": "2026-11-28",
+      "change": "스토어 대표사진: 여러 포 겹친 컷 → 흰 배경 실물 한 포 (광고 전용 이미지 칸 비어 있어 광고도 같은 사진)",
+      "source": "#144/#147"
+    },
+    {
+      "date": "2026-12-01",
+      "change": "광고 노출용 상품명: 청송사과즙 얼음골 사과하나 120ml 50포 → 청송 얼음골 사과즙 50포",
+      "source": "#149"
+    },
+    {
+      "date": "unchanged",
+      "change": "가격 39,900원 무료배송, 입찰 100원, 확장문구",
+      "source": "#147/#149"
+    }
+  ],
+  "sources": [
+    "history.md #147 #149 #150 #151 #152",
+    "result/juice_search_card_review_2026-11-28.md",
+    "result/juice_analysis_2026-11-16/*.csv"
+  ]
+}
