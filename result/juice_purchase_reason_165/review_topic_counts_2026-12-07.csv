@@ -1,0 +1,7 @@
+platform,store,product_id,source_url,displayed_review_total,reviews_sampled,readable_free_text,taste,convenience,family_or_gift,price,volume,shipping,taste_expectation_gap,other_including_no_text
+쿠팡,청송 삼형제농원,8698914518,https://www.coupang.com/vp/products/8698914518,106,104,10,6,1,1,1,2,1,0,97
+네이버,솔스윗,5086758598,https://smartstore.naver.com/solsweet/products/5086758598,2455,50,50,32,4,8,1,2,4,0,12
+네이버,청송재벌농원,4856383215,https://smartstore.naver.com/apple4798/products/4856383215,333,50,50,35,4,12,4,3,4,1,10
+네이버,청송큰집농원,6051514277,https://smartstore.naver.com/highapple/products/6051514277,242,50,50,30,3,11,2,7,10,0,10
+네이버,안녕나의농부,3989929742,https://smartstore.naver.com/sangolpodomaeul/products/3989929742,497,50,50,31,2,8,10,0,3,0,11
+네이버,청송 임가네 사과농원,4789678248,https://smartstore.naver.com/imganeapple/products/4789678248,116,50,50,20,3,18,5,2,7,0,11
