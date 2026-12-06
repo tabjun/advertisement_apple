@@ -1,0 +1,281 @@
+{
+ "request": 165,
+ "intent_demand": [
+  {
+   "intent": "이름·산지를 아는 검색",
+   "motive": "산지 신뢰, 아는 제품 재구매",
+   "narrow_keywords": 4,
+   "narrow_mobile": 1065.0,
+   "narrow_pc": 140.0,
+   "narrow_total": 1205.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "청송사과즙 710",
+    "얼음골사과즙 470",
+    "청송꿀사과즙 15*",
+    "청송얼음골사과즙 10*"
+   ],
+   "missing": [],
+   "narrow_share_pct": 5.3
+  },
+  {
+   "intent": "다른 산지 사과즙",
+   "motive": "산지 비교",
+   "narrow_keywords": 6,
+   "narrow_mobile": 1240.0,
+   "narrow_pc": 100.0,
+   "narrow_total": 1340.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "문경사과즙 640",
+    "영주사과즙 270",
+    "안동사과즙 170",
+    "장수사과즙 170"
+   ],
+   "missing": [],
+   "narrow_share_pct": 5.9
+  },
+  {
+   "intent": "일반 탐색·비교",
+   "motive": "가격·구성 비교, 무엇을 살지 탐색",
+   "narrow_keywords": 10,
+   "narrow_mobile": 12100.0,
+   "narrow_pc": 2455.0,
+   "narrow_total": 14555.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "사과즙 8,690",
+    "사과주스 3,420",
+    "사과쥬스 1,520",
+    "애플주스 300"
+   ],
+   "missing": [],
+   "narrow_share_pct": 63.5
+  },
+  {
+   "intent": "구성·양",
+   "motive": "포수·용량 대비 가격",
+   "narrow_keywords": 4,
+   "narrow_mobile": 900.0,
+   "narrow_pc": 85.0,
+   "narrow_total": 985.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "사과즙50포 450",
+    "사과즙100포 450",
+    "사과즙120ML 50",
+    "사과즙30포 35*"
+   ],
+   "missing": [],
+   "narrow_share_pct": 4.3
+  },
+  {
+   "intent": "원료·제조 확인",
+   "motive": "무엇이 들었나, 어떻게 만들었나",
+   "narrow_keywords": 14,
+   "narrow_mobile": 1685.0,
+   "narrow_pc": 145.0,
+   "narrow_total": 1830.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "생사과즙 510",
+    "명품사과즙 385*",
+    "무농약사과즙 190",
+    "사과즙100% 130"
+   ],
+   "missing": [],
+   "narrow_share_pct": 8.0
+  },
+  {
+   "intent": "아이·가족",
+   "motive": "아이에게 먹여도 되나",
+   "narrow_keywords": 4,
+   "narrow_mobile": 350.0,
+   "narrow_pc": 30.0,
+   "narrow_total": 380.0,
+   "broad_keywords": 6,
+   "broad_total": 1190.0,
+   "top_keywords": [
+    "아기사과즙 190",
+    "아기사과주스 130",
+    "어린이사과주스 45*",
+    "유아사과즙 15*"
+   ],
+   "missing": [],
+   "narrow_share_pct": 1.7
+  },
+  {
+   "intent": "선물",
+   "motive": "받는 사람이 만족할까",
+   "narrow_keywords": 1,
+   "narrow_mobile": 5,
+   "narrow_pc": 5,
+   "narrow_total": 10,
+   "broad_keywords": 3,
+   "broad_total": 1900.0,
+   "top_keywords": [
+    "사과즙선물 10*"
+   ],
+   "missing": [],
+   "narrow_share_pct": 0.0
+  },
+  {
+   "intent": "효능·건강 정보",
+   "motive": "몸에 좋은가(정보 탐색)",
+   "narrow_keywords": 1,
+   "narrow_mobile": 1070.0,
+   "narrow_pc": 120.0,
+   "narrow_total": 1190.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "사과즙효능 1,190"
+   ],
+   "missing": [],
+   "narrow_share_pct": 5.2
+  },
+  {
+   "intent": "다른 브랜드 지명",
+   "motive": "이미 정한 브랜드",
+   "narrow_keywords": 10,
+   "narrow_mobile": 1230.0,
+   "narrow_pc": 180.0,
+   "narrow_total": 1410.0,
+   "broad_keywords": 0,
+   "broad_total": 0,
+   "top_keywords": [
+    "다농이네 410",
+    "산지애사과즙 340",
+    "나는사과에오 280",
+    "아내의사과즙 125*"
+   ],
+   "missing": [],
+   "narrow_share_pct": 6.2
+  }
+ ],
+ "intent_demand_note": "키워드도구 월간 통합검색수(PC+모바일), 파워링크 기준·쇼핑 노출 아님. '< 10'은 5로 합산(*표시). broad는 사과즙 외 상품(생과 선물세트·다른 음료)이 섞인 검색어라 따로 둠.",
+ "past_click_intent": {
+  "period": "2025-11-01~2026-01-31",
+  "total_impressions": 15283.0,
+  "total_clicks": 104.0,
+  "by_intent": {
+   "산지(청송) 검색": {
+    "queries": 3,
+    "impressions": 8024.0,
+    "clicks": 46.0,
+    "conversions": 0.0,
+    "ctr_pct": 0.57,
+    "click_share_pct": 44.2
+   },
+   "제품 이름(얼음골) 검색": {
+    "queries": 8,
+    "impressions": 2882.0,
+    "clicks": 44.0,
+    "conversions": 1.0,
+    "ctr_pct": 1.53,
+    "click_share_pct": 42.3
+   },
+   "농원 이름 검색": {
+    "queries": 11,
+    "impressions": 4373.0,
+    "clicks": 13.0,
+    "conversions": 0.0,
+    "ctr_pct": 0.3,
+    "click_share_pct": 12.5
+   },
+   "다른 산지·다른 농가": {
+    "queries": 1,
+    "impressions": 4.0,
+    "clicks": 1.0,
+    "conversions": 0.0,
+    "ctr_pct": 25.0,
+    "click_share_pct": 1.0
+   }
+  },
+  "known_name_excl_형제농원": {
+   "impressions": 3359.0,
+   "clicks": 56.0,
+   "ctr_pct": 1.67
+  },
+  "청송사과즙": {
+   "impressions": 8015.0,
+   "clicks": 44.0,
+   "ctr_pct": 0.55
+  },
+  "형제농원": {
+   "impressions": 3896.0,
+   "clicks": 1.0
+  },
+  "generic_clicked_queries": [],
+  "note": "클릭이 1회 이상인 검색어 23개만 들어 있는 내보내기. 클릭 0 검색어는 이 파일에 없음."
+ },
+ "timing": {
+  "winter_2025": {
+   "months": [
+    "2025-11",
+    "2025-12"
+   ],
+   "clicks": 53.0,
+   "events": 0.0,
+   "value": 0.0
+  },
+  "spring_2026": {
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05"
+   ],
+   "clicks": 253.0,
+   "events": 8.0,
+   "value": 268500.0
+  },
+  "fall_2026": {
+   "months": [
+    "2026-09",
+    "2026-10"
+   ],
+   "clicks": 26.0,
+   "events": 0.0,
+   "value": 0.0
+  },
+  "spring_events_per_click_pct": 3.16,
+  "p_zero_winter_if_same_rate": 0.214,
+  "p_zero_fall_if_same_rate": 0.452,
+  "note": "귀속 전환은 15일 귀속 이벤트이며 순주문 아님. 2026-01-12 카드 표시가 39,900원인 날 귀속 결제액 28,900원: 할인·다른 옵션·다른 상품 귀속 가능, 미확인."
+ },
+ "card_compare": {
+  "competitor_n": 8,
+  "price_median": 30000.0,
+  "price_per_pouch_median": 600.0,
+  "review_median": 173.5,
+  "review_ge100": 5,
+  "ours_now": {
+   "price": 39900,
+   "per_pouch": 798,
+   "reviews": 1
+  },
+  "ours_planned": {
+   "price": 29900,
+   "per_pouch": 598,
+   "note": "판매자 결정 #93, 미적용"
+  },
+  "title_signals_in_competitors": {
+   "100포 등 큰 구성": 3,
+   "원료·제조 표시(100%·NFC·착즙·무설탕·무색소·99.9%)": 4,
+   "인증(HACCP)": 2,
+   "용도(선물·어린이)": 2,
+   "시즌(햇·연도)": 2,
+   "용량 120ml": 7
+  },
+  "our_ad_title": "청송 얼음골 사과즙 50포",
+  "our_store_name_S0": "청송 얼음골 사과주스 사과즙 생과 착즙 무첨가 삼형제농원",
+  "ours_premium_pct": 33.0
+ }
+}
