@@ -1,0 +1,7 @@
+platform,store,product_id,source_url,displayed_review_total,reviews_sampled,readable_free_text,taste,convenience,family_or_gift,price,volume,shipping,taste_expectation_gap,other_including_no_text
+쿠팡,청송 삼형제농원,8698914518,https://www.coupang.com/vp/products/8698914518,106,104,10,6,1,1,1,2,1,0,97
+네이버,경쟁 A,,,2455,50,50,32,4,8,1,2,4,0,12
+네이버,경쟁 C,,,333,50,50,35,4,12,4,3,4,1,10
+네이버,경쟁 D,,,242,50,50,30,3,11,2,7,10,0,10
+네이버,경쟁 B,,,497,50,50,31,2,8,10,0,3,0,11
+네이버,경쟁 E,,,116,50,50,20,3,18,5,2,7,0,11
