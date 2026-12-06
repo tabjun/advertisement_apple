@@ -1,0 +1,1575 @@
+{
+ "request": 168,
+ "check_totals": {
+  "recent": {
+   "rows": 454,
+   "zero_click_rows": 442,
+   "imp": 2811,
+   "clk": 16,
+   "conv": 0.0,
+   "buy": 0.0,
+   "cost": 1205.0
+  },
+  "past": {
+   "rows": 3952,
+   "zero_click_rows": 3756,
+   "imp": 46463,
+   "clk": 235,
+   "conv": 8.0,
+   "buy": 5.0,
+   "cost": 18230.0
+  }
+ },
+ "exact_queries": {
+  "사과즙": {
+   "recent": {
+    "all": {
+     "imp": 9,
+     "clk": 0,
+     "ctr_pct": 0.0,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 0,
+     "rank_w": 13.0,
+     "rank_cover_pct": 100.0,
+     "rows": 5
+    },
+    "naver_mobile": {
+     "imp": 1,
+     "clk": 0,
+     "ctr_pct": 0.0,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 0,
+     "rank_w": 10.0,
+     "rank_cover_pct": 100.0,
+     "rows": 1
+    },
+    "by_media": {
+     "당근마켓-모바일": 7,
+     "네이버 통합검색 추천-모바일": 1,
+     "폴센트-모바일": 1
+    }
+   },
+   "past": {
+    "all": {
+     "imp": 4019,
+     "clk": 3,
+     "ctr_pct": 0.07,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 231,
+     "rank_w": 13.69,
+     "rank_cover_pct": 100.0,
+     "rows": 40
+    },
+    "naver_mobile": "행 없음",
+    "by_media": {
+     "당근마켓-모바일": 4019
+    }
+   }
+  },
+  "청송사과즙": {
+   "recent": {
+    "all": {
+     "imp": 2066,
+     "clk": 12,
+     "ctr_pct": 0.58,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 985,
+     "rank_w": 3.81,
+     "rank_cover_pct": 100.0,
+     "rows": 91
+    },
+    "naver_mobile": {
+     "imp": 205,
+     "clk": 4,
+     "ctr_pct": 1.95,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 328,
+     "rank_w": 8.41,
+     "rank_cover_pct": 100.0,
+     "rows": 49
+    },
+    "by_media": {
+     "당근마켓-모바일": 1817,
+     "네이버 쇼핑 - 모바일": 17,
+     "네이버 통합검색 추천-모바일": 12,
+     "네이버플러스 스토어 - PC": 10,
+     "네이트검색-모바일": 1,
+     "네이버플러스 스토어 - 모바일": 100,
+     "쇼핑하우-모바일": 7,
+     "다음-모바일": 5,
+     "네이버 통합검색 - 모바일": 64,
+     "Bing-PC": 2,
+     "네이트검색-PC": 1,
+     "에누리-모바일": 1,
+     "네이버 쇼핑 - PC": 12,
+     "다음-PC": 4,
+     "네이버 검색탭 - 모바일": 12,
+     "쇼핑하우-PC": 1
+    }
+   },
+   "past": {
+    "all": {
+     "imp": 12445,
+     "clk": 103,
+     "ctr_pct": 0.83,
+     "buy": 1.0,
+     "conv": 2.0,
+     "cost": 8838,
+     "rank_w": 3.06,
+     "rank_cover_pct": 100.0,
+     "rows": 717
+    },
+    "naver_mobile": {
+     "imp": 1174,
+     "clk": 20,
+     "ctr_pct": 1.7,
+     "buy": 1.0,
+     "conv": 1.0,
+     "cost": 2035,
+     "rank_w": 9.18,
+     "rank_cover_pct": 100.0,
+     "rows": 404
+    },
+    "by_media": {
+     "네이버 통합검색 추천-모바일": 137,
+     "네이버플러스 스토어 - PC": 70,
+     "헬로마켓-PC": 5,
+     "중고나라-모바일": 1,
+     "최저가마켓-모바일": 10,
+     "번개장터 - 모바일": 6,
+     "네이버 쇼핑 추천 - 모바일": 1,
+     "네이트검색-PC": 3,
+     "쇼핑하우-PC": 5,
+     "쇼핑하우-모바일": 41,
+     "네이버플러스 스토어 - 모바일": 553,
+     "다음-모바일": 10,
+     "Bing-PC": 3,
+     "에누리-PC": 2,
+     "당근마켓-모바일": 11044,
+     "ZUM - PC": 3,
+     "다나와 - PC": 2,
+     "홈쇼핑모아-모바일": 2,
+     "에누리-모바일": 14,
+     "네이버 쇼핑 - PC": 28,
+     "기타 매체": 1,
+     "다나와 - 모바일": 4,
+     "네이버 통합검색 - 모바일": 356,
+     "다음-PC": 17,
+     "네이버 쇼핑 - 모바일": 127
+    }
+   }
+  },
+  "사과즙50포": {
+   "recent": {
+    "all": {
+     "imp": 11,
+     "clk": 0,
+     "ctr_pct": 0.0,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 0,
+     "rank_w": 19.93,
+     "rank_cover_pct": 100.0,
+     "rows": 8
+    },
+    "naver_mobile": {
+     "imp": 3,
+     "clk": 0,
+     "ctr_pct": 0.0,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 0,
+     "rank_w": 32.0,
+     "rank_cover_pct": 100.0,
+     "rows": 3
+    },
+    "by_media": {
+     "당근마켓-모바일": 4,
+     "쇼핑하우-모바일": 2,
+     "네이버플러스 스토어 - 모바일": 2,
+     "네이버 통합검색 - 모바일": 1,
+     "다음-PC": 1,
+     "쇼핑하우-PC": 1
+    }
+   },
+   "past": {
+    "all": {
+     "imp": 1,
+     "clk": 0,
+     "ctr_pct": 0.0,
+     "buy": 0.0,
+     "conv": 0.0,
+     "cost": 0,
+     "rank_w": 20.0,
+     "rank_cover_pct": 100.0,
+     "rows": 1
+    },
+    "naver_mobile": "행 없음",
+    "by_media": {
+     "당근마켓-모바일": 1
+    }
+   }
+  },
+  "아기사과즙": {
+   "recent": {
+    "all": "행 없음",
+    "naver_mobile": "행 없음",
+    "by_media": {}
+   },
+   "past": {
+    "all": "행 없음",
+    "naver_mobile": "행 없음",
+    "by_media": {}
+   }
+  },
+  "사과즙효능": {
+   "recent": {
+    "all": "행 없음",
+    "naver_mobile": "행 없음",
+    "by_media": {}
+   },
+   "past": {
+    "all": "행 없음",
+    "naver_mobile": "행 없음",
+    "by_media": {}
+   }
+  }
+ },
+ "intent_total": {
+  "2026-01~05": {
+   "일반 비교": {
+    "imp": 4061,
+    "clk": 3,
+    "ctr_pct": 0.07,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 231,
+    "rank_w": 13.62,
+    "rank_cover_pct": 100.0,
+    "rows": 78,
+    "imp_share_pct": 8.7
+   },
+   "구성·양": {
+    "imp": 35,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 10.94,
+    "rank_cover_pct": 100.0,
+    "rows": 13,
+    "imp_share_pct": 0.1
+   },
+   "정보 탐색(원료·효능·추천)": {
+    "imp": 61,
+    "clk": 1,
+    "ctr_pct": 1.64,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 99,
+    "rank_w": 9.24,
+    "rank_cover_pct": 100.0,
+    "rows": 43,
+    "imp_share_pct": 0.1
+   },
+   "가족·용도": {
+    "imp": 1,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.0,
+    "rank_cover_pct": 100.0,
+    "rows": 1,
+    "imp_share_pct": 0.0
+   },
+   "이름·산지": {
+    "imp": 16188,
+    "clk": 205,
+    "ctr_pct": 1.27,
+    "buy": 5.0,
+    "conv": 8.0,
+    "cost": 15814,
+    "rank_w": 3.3,
+    "rank_cover_pct": 100.0,
+    "rows": 2047,
+    "imp_share_pct": 34.8
+   },
+   "이름·산지+규격": {
+    "imp": 46,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.67,
+    "rank_cover_pct": 100.0,
+    "rows": 38,
+    "imp_share_pct": 0.1
+   },
+   "얼음골 단독(지명 모호)": {
+    "imp": 22728,
+    "clk": 6,
+    "ctr_pct": 0.03,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 528,
+    "rank_w": 9.6,
+    "rank_cover_pct": 100.0,
+    "rows": 131,
+    "imp_share_pct": 48.9
+   },
+   "우리 농원명": {
+    "imp": 918,
+    "clk": 9,
+    "ctr_pct": 0.98,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 495,
+    "rank_w": 1.55,
+    "rank_cover_pct": 100.0,
+    "rows": 359,
+    "imp_share_pct": 2.0
+   },
+   "다른 브랜드·상호": {
+    "imp": 2250,
+    "clk": 8,
+    "ctr_pct": 0.36,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 733,
+    "rank_w": 2.7,
+    "rank_cover_pct": 100.0,
+    "rows": 1109,
+    "imp_share_pct": 4.8
+   },
+   "다른 산지": {
+    "imp": 166,
+    "clk": 3,
+    "ctr_pct": 1.81,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 330,
+    "rank_w": 4.43,
+    "rank_cover_pct": 100.0,
+    "rows": 124,
+    "imp_share_pct": 0.4
+   },
+   "미분류": {
+    "imp": 9,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 15.89,
+    "rank_cover_pct": 100.0,
+    "rows": 9,
+    "imp_share_pct": 0.0
+   },
+   "비교 검색 묶음(이름 모름)|네이버 자체 모바일": {
+    "imp": 81,
+    "clk": 1,
+    "ctr_pct": 1.23,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 99,
+    "rank_w": 8.59,
+    "rank_cover_pct": 100.0,
+    "rows": 64
+   },
+   "비교 검색 묶음(이름 모름)|당근 모바일": {
+    "imp": 4059,
+    "clk": 3,
+    "ctr_pct": 0.07,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 231,
+    "rank_w": 13.65,
+    "rank_cover_pct": 100.0,
+    "rows": 55
+   },
+   "비교 검색 묶음(이름 모름)|기타 제휴 모바일": {
+    "imp": 2,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 6.0,
+    "rank_cover_pct": 100.0,
+    "rows": 2
+   },
+   "비교 검색 묶음(이름 모름)|PC 전체": {
+    "imp": 16,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 9.06,
+    "rank_cover_pct": 100.0,
+    "rows": 14
+   },
+   "비교 검색 묶음(이름 모름)|전체": {
+    "imp": 4158,
+    "clk": 4,
+    "ctr_pct": 0.1,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 330,
+    "rank_w": 13.53,
+    "rank_cover_pct": 100.0,
+    "rows": 135
+   },
+   "이름·산지 묶음(규격 포함)|네이버 자체 모바일": {
+    "imp": 4172,
+    "clk": 103,
+    "ctr_pct": 2.47,
+    "buy": 4.0,
+    "conv": 6.0,
+    "cost": 7726,
+    "rank_w": 5.81,
+    "rank_cover_pct": 100.0,
+    "rows": 1351
+   },
+   "이름·산지 묶음(규격 포함)|당근 모바일": {
+    "imp": 11325,
+    "clk": 81,
+    "ctr_pct": 0.72,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 6506,
+    "rank_w": 2.29,
+    "rank_cover_pct": 100.0,
+    "rows": 241
+   },
+   "이름·산지 묶음(규격 포함)|기타 제휴 모바일": {
+    "imp": 254,
+    "clk": 11,
+    "ctr_pct": 4.33,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 889,
+    "rank_w": 4.01,
+    "rank_cover_pct": 100.0,
+    "rows": 165
+   },
+   "이름·산지 묶음(규격 포함)|PC 전체": {
+    "imp": 483,
+    "clk": 10,
+    "ctr_pct": 2.07,
+    "buy": 1.0,
+    "conv": 2.0,
+    "cost": 693,
+    "rank_w": 5.29,
+    "rank_cover_pct": 100.0,
+    "rows": 328
+   },
+   "이름·산지 묶음(규격 포함)|전체": {
+    "imp": 16234,
+    "clk": 205,
+    "ctr_pct": 1.26,
+    "buy": 5.0,
+    "conv": 8.0,
+    "cost": 15814,
+    "rank_w": 3.31,
+    "rank_cover_pct": 100.0,
+    "rows": 2085
+   }
+  },
+  "2026-11-19~12-03": {
+   "일반 비교": {
+    "imp": 11,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 12.82,
+    "rank_cover_pct": 100.0,
+    "rows": 7,
+    "imp_share_pct": 0.4
+   },
+   "구성·양": {
+    "imp": 15,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 17.68,
+    "rank_cover_pct": 100.0,
+    "rows": 11,
+    "imp_share_pct": 0.5
+   },
+   "정보 탐색(원료·효능·추천)": {
+    "imp": 1,
+    "clk": 1,
+    "ctr_pct": 100.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 55,
+    "rank_w": 1.0,
+    "rank_cover_pct": 100.0,
+    "rows": 1,
+    "imp_share_pct": 0.0
+   },
+   "가족·용도": {
+    "imp": 2,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 10.0,
+    "rank_cover_pct": 100.0,
+    "rows": 2,
+    "imp_share_pct": 0.1
+   },
+   "이름·산지": {
+    "imp": 2411,
+    "clk": 15,
+    "ctr_pct": 0.62,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 1150,
+    "rank_w": 4.28,
+    "rank_cover_pct": 100.0,
+    "rows": 269,
+    "imp_share_pct": 85.8
+   },
+   "이름·산지+규격": {
+    "imp": 282,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.09,
+    "rank_cover_pct": 100.0,
+    "rows": 103,
+    "imp_share_pct": 10.0
+   },
+   "얼음골 단독(지명 모호)": {
+    "imp": 0,
+    "clk": 0,
+    "ctr_pct": null,
+    "buy": 0,
+    "conv": 0,
+    "cost": 0,
+    "rank_w": null,
+    "rank_cover_pct": null,
+    "rows": 0,
+    "imp_share_pct": 0.0
+   },
+   "우리 농원명": {
+    "imp": 0,
+    "clk": 0,
+    "ctr_pct": null,
+    "buy": 0,
+    "conv": 0,
+    "cost": 0,
+    "rank_w": null,
+    "rank_cover_pct": null,
+    "rows": 0,
+    "imp_share_pct": 0.0
+   },
+   "다른 브랜드·상호": {
+    "imp": 87,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 4.68,
+    "rank_cover_pct": 100.0,
+    "rows": 59,
+    "imp_share_pct": 3.1
+   },
+   "다른 산지": {
+    "imp": 2,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 13.5,
+    "rank_cover_pct": 100.0,
+    "rows": 2,
+    "imp_share_pct": 0.1
+   },
+   "미분류": {
+    "imp": 0,
+    "clk": 0,
+    "ctr_pct": null,
+    "buy": 0,
+    "conv": 0,
+    "cost": 0,
+    "rank_w": null,
+    "rank_cover_pct": null,
+    "rows": 0,
+    "imp_share_pct": 0.0
+   },
+   "비교 검색 묶음(이름 모름)|네이버 자체 모바일": {
+    "imp": 9,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 19.33,
+    "rank_cover_pct": 100.0,
+    "rows": 9
+   },
+   "비교 검색 묶음(이름 모름)|당근 모바일": {
+    "imp": 11,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 13.84,
+    "rank_cover_pct": 100.0,
+    "rows": 4
+   },
+   "비교 검색 묶음(이름 모름)|기타 제휴 모바일": {
+    "imp": 7,
+    "clk": 1,
+    "ctr_pct": 14.29,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 55,
+    "rank_w": 9.71,
+    "rank_cover_pct": 100.0,
+    "rows": 6
+   },
+   "비교 검색 묶음(이름 모름)|PC 전체": {
+    "imp": 2,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 16.5,
+    "rank_cover_pct": 100.0,
+    "rows": 2
+   },
+   "비교 검색 묶음(이름 모름)|전체": {
+    "imp": 29,
+    "clk": 1,
+    "ctr_pct": 3.45,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 55,
+    "rank_w": 14.73,
+    "rank_cover_pct": 100.0,
+    "rows": 21
+   },
+   "이름·산지 묶음(규격 포함)|네이버 자체 모바일": {
+    "imp": 675,
+    "clk": 7,
+    "ctr_pct": 1.04,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 493,
+    "rank_w": 7.11,
+    "rank_cover_pct": 100.0,
+    "rows": 256
+   },
+   "이름·산지 묶음(규격 포함)|당근 모바일": {
+    "imp": 1866,
+    "clk": 8,
+    "ctr_pct": 0.43,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 657,
+    "rank_w": 3.15,
+    "rank_cover_pct": 100.0,
+    "rows": 24
+   },
+   "이름·산지 묶음(규격 포함)|기타 제휴 모바일": {
+    "imp": 44,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.12,
+    "rank_cover_pct": 100.0,
+    "rows": 27
+   },
+   "이름·산지 묶음(규격 포함)|PC 전체": {
+    "imp": 108,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 7.86,
+    "rank_cover_pct": 100.0,
+    "rows": 65
+   },
+   "이름·산지 묶음(규격 포함)|전체": {
+    "imp": 2693,
+    "clk": 15,
+    "ctr_pct": 0.56,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 1150,
+    "rank_w": 4.36,
+    "rank_cover_pct": 100.0,
+    "rows": 372
+   }
+  }
+ },
+ "unclassified_share": {
+  "2026-01~05": 0.0,
+  "2026-11-19~12-03": 0.0
+ },
+ "period_media": [
+  {
+   "imp": 210,
+   "clk": 6,
+   "ctr_pct": 2.86,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 438,
+   "rank_w": 7.62,
+   "rank_cover_pct": 100.0,
+   "rows": 94,
+   "media": "네이버 자체 모바일",
+   "period": "11/19~23",
+   "days": 5,
+   "imp_per_day": 42.0,
+   "청송사과즙_imp": 74,
+   "청송사과즙_clk": 4,
+   "청송사과즙_rank_w": 7.58,
+   "name_origin_share_pct": 87.1,
+   "generic_imp": 0,
+   "other_share_pct": 12.9,
+   "upper95_ctr_if_zero": null
+  },
+  {
+   "imp": 134,
+   "clk": 0,
+   "ctr_pct": 0.0,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 0,
+   "rank_w": 8.24,
+   "rank_cover_pct": 100.0,
+   "rows": 60,
+   "media": "네이버 자체 모바일",
+   "period": "11/24~27",
+   "days": 4,
+   "imp_per_day": 33.5,
+   "청송사과즙_imp": 52,
+   "청송사과즙_clk": 0,
+   "청송사과즙_rank_w": 8.8,
+   "name_origin_share_pct": 95.5,
+   "generic_imp": 2,
+   "other_share_pct": 3.0,
+   "upper95_ctr_if_zero": 2.21,
+   "expected_clk_at_1119_23_ctr_by_group": 4.8,
+   "p_le_observed_if_expected": 0.008
+  },
+  {
+   "imp": 175,
+   "clk": 1,
+   "ctr_pct": 0.57,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 55,
+   "rank_w": 6.76,
+   "rank_cover_pct": 100.0,
+   "rows": 76,
+   "media": "네이버 자체 모바일",
+   "period": "11/28~30",
+   "days": 3,
+   "imp_per_day": 58.3,
+   "청송사과즙_imp": 42,
+   "청송사과즙_clk": 0,
+   "청송사과즙_rank_w": 9.58,
+   "name_origin_share_pct": 85.1,
+   "generic_imp": 4,
+   "other_share_pct": 12.6,
+   "upper95_ctr_if_zero": null,
+   "expected_clk_at_1119_23_ctr_by_group": 4.31,
+   "p_le_observed_if_expected": 0.071
+  },
+  {
+   "imp": 228,
+   "clk": 0,
+   "ctr_pct": 0.0,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 0,
+   "rank_w": 6.16,
+   "rank_cover_pct": 100.0,
+   "rows": 77,
+   "media": "네이버 자체 모바일",
+   "period": "12/1~3",
+   "days": 3,
+   "imp_per_day": 76.0,
+   "청송사과즙_imp": 37,
+   "청송사과즙_clk": 0,
+   "청송사과즙_rank_w": 8.21,
+   "name_origin_share_pct": 94.3,
+   "generic_imp": 3,
+   "other_share_pct": 4.4,
+   "upper95_ctr_if_zero": 1.31,
+   "expected_clk_at_1119_23_ctr_by_group": 3.96,
+   "p_le_observed_if_expected": 0.019
+  },
+  {
+   "imp": 258,
+   "clk": 1,
+   "ctr_pct": 0.39,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 55,
+   "rank_w": 3.12,
+   "rank_cover_pct": 100.0,
+   "rows": 6,
+   "media": "당근 모바일",
+   "period": "11/19~23",
+   "days": 5,
+   "imp_per_day": 51.6,
+   "청송사과즙_imp": 256,
+   "청송사과즙_clk": 1,
+   "청송사과즙_rank_w": 3.13,
+   "name_origin_share_pct": 100.0,
+   "generic_imp": 0,
+   "other_share_pct": 0.0,
+   "upper95_ctr_if_zero": null
+  },
+  {
+   "imp": 1219,
+   "clk": 6,
+   "ctr_pct": 0.49,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 501,
+   "rank_w": 3.32,
+   "rank_cover_pct": 100.0,
+   "rows": 6,
+   "media": "당근 모바일",
+   "period": "11/24~27",
+   "days": 4,
+   "imp_per_day": 304.8,
+   "청송사과즙_imp": 1209,
+   "청송사과즙_clk": 6,
+   "청송사과즙_rank_w": 3.32,
+   "name_origin_share_pct": 100.0,
+   "generic_imp": 0,
+   "other_share_pct": 0.0,
+   "upper95_ctr_if_zero": null,
+   "expected_clk_at_1119_23_ctr_by_group": 4.72,
+   "p_le_observed_if_expected": 0.801
+  },
+  {
+   "imp": 260,
+   "clk": 0,
+   "ctr_pct": 0.0,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 0,
+   "rank_w": 3.36,
+   "rank_cover_pct": 100.0,
+   "rows": 7,
+   "media": "당근 모바일",
+   "period": "11/28~30",
+   "days": 3,
+   "imp_per_day": 86.7,
+   "청송사과즙_imp": 244,
+   "청송사과즙_clk": 0,
+   "청송사과즙_rank_w": 3.14,
+   "name_origin_share_pct": 98.1,
+   "generic_imp": 5,
+   "other_share_pct": 0.0,
+   "upper95_ctr_if_zero": 1.15,
+   "expected_clk_at_1119_23_ctr_by_group": 0.99,
+   "p_le_observed_if_expected": 0.372
+  },
+  {
+   "imp": 140,
+   "clk": 1,
+   "ctr_pct": 0.71,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 101,
+   "rank_w": 2.17,
+   "rank_cover_pct": 100.0,
+   "rows": 9,
+   "media": "당근 모바일",
+   "period": "12/1~3",
+   "days": 3,
+   "imp_per_day": 46.7,
+   "청송사과즙_imp": 108,
+   "청송사과즙_clk": 1,
+   "청송사과즙_rank_w": 1.7,
+   "name_origin_share_pct": 95.7,
+   "generic_imp": 6,
+   "other_share_pct": 0.0,
+   "upper95_ctr_if_zero": null,
+   "expected_clk_at_1119_23_ctr_by_group": 0.52,
+   "p_le_observed_if_expected": 0.904
+  }
+ ],
+ "base_ctr_1119_23_by_group": {
+  "네이버 자체 모바일": {
+   "이름·산지": 0.044444444444444446,
+   "이름·산지+규격": 0.0,
+   "기타": 0.0
+  },
+  "당근 모바일": {
+   "이름·산지": 0.003875968992248062,
+   "이름·산지+규격": 0,
+   "기타": 0
+  }
+ },
+ "reconcile": {
+  "daily_media_1124_1203(상품 일별 매체 보고서)": {
+   "imp": 2456,
+   "clk": 11
+  },
+  "query_report_1124_1203(검색어 보고서)": {
+   "imp": 2282,
+   "clk": 9
+  },
+  "monthly_observed_vs_query_2026": {
+   "2026-01": {
+    "monthly_report_clk": 59.0,
+    "query_report_clk": 56,
+    "monthly_events": 1.0,
+    "query_conv": 1.0,
+    "query_imp": 8893
+   },
+   "2026-02": {
+    "monthly_report_clk": 64.0,
+    "query_report_clk": 60,
+    "monthly_events": 1.0,
+    "query_conv": 1.0,
+    "query_imp": 15999
+   },
+   "2026-03": {
+    "monthly_report_clk": 76.0,
+    "query_report_clk": 70,
+    "monthly_events": 3.0,
+    "query_conv": 3.0,
+    "query_imp": 9489
+   },
+   "2026-04": {
+    "monthly_report_clk": 32.0,
+    "query_report_clk": 27,
+    "monthly_events": 1.0,
+    "query_conv": 1.0,
+    "query_imp": 6097
+   },
+   "2026-05": {
+    "monthly_report_clk": 22.0,
+    "query_report_clk": 22,
+    "monthly_events": 2.0,
+    "query_conv": 2.0,
+    "query_imp": 5985
+   }
+  }
+ },
+ "purchase_queries_2026_01_05": {
+  "얼음골사과하나즙": {
+   "buy": 1.0,
+   "conv": 1.0,
+   "media": [
+    "네이버 통합검색 - 모바일"
+   ],
+   "intent": "이름·산지"
+  },
+  "청송얼음골사과주스": {
+   "buy": 2.0,
+   "conv": 3.0,
+   "media": [
+    "네이버 쇼핑 - PC",
+    "네이버플러스 스토어 - 모바일"
+   ],
+   "intent": "이름·산지"
+  },
+  "청송사과즙": {
+   "buy": 1.0,
+   "conv": 2.0,
+   "media": [
+    "네이버 통합검색 추천-모바일",
+    "네이버플러스 스토어 - PC"
+   ],
+   "intent": "이름·산지"
+  },
+  "청송얼음골사과즙": {
+   "buy": 1.0,
+   "conv": 2.0,
+   "media": [
+    "네이버 쇼핑 - 모바일",
+    "네이버플러스 스토어 - 모바일"
+   ],
+   "intent": "이름·산지"
+  }
+ },
+ "media_total": {
+  "2026-01~05": {
+   "네이버 자체 모바일": {
+    "imp": 6664,
+    "clk": 122,
+    "ctr_pct": 1.83,
+    "buy": 4.0,
+    "conv": 6.0,
+    "cost": 9273,
+    "rank_w": 4.57,
+    "rank_cover_pct": 100.0,
+    "rows": 2468,
+    "imp_share_pct": 14.3,
+    "clk_share_pct": 51.9
+   },
+   "당근 모바일": {
+    "imp": 38365,
+    "clk": 90,
+    "ctr_pct": 0.23,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 7265,
+    "rank_w": 7.85,
+    "rank_cover_pct": 100.0,
+    "rows": 529,
+    "imp_share_pct": 82.6,
+    "clk_share_pct": 38.3
+   },
+   "기타 제휴 모바일": {
+    "imp": 597,
+    "clk": 11,
+    "ctr_pct": 1.84,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 889,
+    "rank_w": 2.91,
+    "rank_cover_pct": 100.0,
+    "rows": 375,
+    "imp_share_pct": 1.3,
+    "clk_share_pct": 4.7
+   },
+   "PC 전체": {
+    "imp": 837,
+    "clk": 12,
+    "ctr_pct": 1.43,
+    "buy": 1.0,
+    "conv": 2.0,
+    "cost": 803,
+    "rank_w": 3.95,
+    "rank_cover_pct": 100.0,
+    "rows": 580,
+    "imp_share_pct": 1.8,
+    "clk_share_pct": 5.1
+   },
+   "(네이버 모바일 통합검색)": {
+    "imp": 3636,
+    "clk": 80,
+    "ctr_pct": 2.2,
+    "buy": 1.0,
+    "conv": 1.0,
+    "cost": 6028,
+    "rank_w": 4.14,
+    "rank_cover_pct": 100.0,
+    "rows": 1245,
+    "imp_share_pct": 7.8,
+    "clk_share_pct": 34.0
+   }
+  },
+  "2026-11-19~12-03": {
+   "네이버 자체 모바일": {
+    "imp": 747,
+    "clk": 7,
+    "ctr_pct": 0.94,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 493,
+    "rank_w": 7.08,
+    "rank_cover_pct": 100.0,
+    "rows": 307,
+    "imp_share_pct": 26.6,
+    "clk_share_pct": 43.8
+   },
+   "당근 모바일": {
+    "imp": 1877,
+    "clk": 8,
+    "ctr_pct": 0.43,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 657,
+    "rank_w": 3.21,
+    "rank_cover_pct": 100.0,
+    "rows": 28,
+    "imp_share_pct": 66.8,
+    "clk_share_pct": 50.0
+   },
+   "기타 제휴 모바일": {
+    "imp": 64,
+    "clk": 1,
+    "ctr_pct": 1.56,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 55,
+    "rank_w": 5.66,
+    "rank_cover_pct": 100.0,
+    "rows": 42,
+    "imp_share_pct": 2.3,
+    "clk_share_pct": 6.2
+   },
+   "PC 전체": {
+    "imp": 123,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 7.53,
+    "rank_cover_pct": 100.0,
+    "rows": 77,
+    "imp_share_pct": 4.4,
+    "clk_share_pct": 0.0
+   },
+   "(네이버 모바일 통합검색)": {
+    "imp": 380,
+    "clk": 5,
+    "ctr_pct": 1.32,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 383,
+    "rank_w": 5.92,
+    "rank_cover_pct": 100.0,
+    "rows": 146,
+    "imp_share_pct": 13.5,
+    "clk_share_pct": 31.2
+   }
+  }
+ },
+ "name_split": {
+  "2026-01~05": {
+   "네이버 자체 모바일|제품명(얼음골·사과하나)": {
+    "imp": 2804,
+    "clk": 82,
+    "ctr_pct": 2.92,
+    "buy": 3.0,
+    "conv": 5.0,
+    "cost": 5603,
+    "rank_w": 4.2,
+    "rank_cover_pct": 100.0,
+    "rows": 773
+   },
+   "네이버 자체 모바일|산지 일반(청송)": {
+    "imp": 1368,
+    "clk": 21,
+    "ctr_pct": 1.54,
+    "buy": 1.0,
+    "conv": 1.0,
+    "cost": 2123,
+    "rank_w": 9.11,
+    "rank_cover_pct": 100.0,
+    "rows": 578
+   },
+   "당근 모바일|제품명(얼음골·사과하나)": {
+    "imp": 281,
+    "clk": 3,
+    "ctr_pct": 1.07,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 198,
+    "rank_w": 1.29,
+    "rank_cover_pct": 100.0,
+    "rows": 95
+   },
+   "당근 모바일|산지 일반(청송)": {
+    "imp": 11044,
+    "clk": 78,
+    "ctr_pct": 0.71,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 6308,
+    "rank_w": 2.31,
+    "rank_cover_pct": 100.0,
+    "rows": 146
+   },
+   "기타 제휴 모바일|제품명(얼음골·사과하나)": {
+    "imp": 150,
+    "clk": 7,
+    "ctr_pct": 4.67,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 504,
+    "rank_w": 3.2,
+    "rank_cover_pct": 100.0,
+    "rows": 88
+   },
+   "기타 제휴 모바일|산지 일반(청송)": {
+    "imp": 104,
+    "clk": 4,
+    "ctr_pct": 3.85,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 385,
+    "rank_w": 5.17,
+    "rank_cover_pct": 100.0,
+    "rows": 77
+   },
+   "PC 전체|제품명(얼음골·사과하나)": {
+    "imp": 331,
+    "clk": 8,
+    "ctr_pct": 2.42,
+    "buy": 1.0,
+    "conv": 1.0,
+    "cost": 495,
+    "rank_w": 3.57,
+    "rank_cover_pct": 100.0,
+    "rows": 214
+   },
+   "PC 전체|산지 일반(청송)": {
+    "imp": 152,
+    "clk": 2,
+    "ctr_pct": 1.32,
+    "buy": 0.0,
+    "conv": 1.0,
+    "cost": 198,
+    "rank_w": 9.02,
+    "rank_cover_pct": 100.0,
+    "rows": 114
+   }
+  },
+  "2026-11-19~12-03": {
+   "네이버 자체 모바일|제품명(얼음골·사과하나)": {
+    "imp": 210,
+    "clk": 3,
+    "ctr_pct": 1.43,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 165,
+    "rank_w": 6.83,
+    "rank_cover_pct": 100.0,
+    "rows": 113
+   },
+   "네이버 자체 모바일|산지 일반(청송)": {
+    "imp": 465,
+    "clk": 4,
+    "ctr_pct": 0.86,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 328,
+    "rank_w": 7.23,
+    "rank_cover_pct": 100.0,
+    "rows": 143
+   },
+   "당근 모바일|제품명(얼음골·사과하나)": {
+    "imp": 48,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 2.33,
+    "rank_cover_pct": 100.0,
+    "rows": 8
+   },
+   "당근 모바일|산지 일반(청송)": {
+    "imp": 1818,
+    "clk": 8,
+    "ctr_pct": 0.44,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 657,
+    "rank_w": 3.17,
+    "rank_cover_pct": 100.0,
+    "rows": 16
+   },
+   "기타 제휴 모바일|제품명(얼음골·사과하나)": {
+    "imp": 7,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 3.29,
+    "rank_cover_pct": 100.0,
+    "rows": 5
+   },
+   "기타 제휴 모바일|산지 일반(청송)": {
+    "imp": 37,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.46,
+    "rank_cover_pct": 100.0,
+    "rows": 22
+   },
+   "PC 전체|제품명(얼음골·사과하나)": {
+    "imp": 63,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 7.05,
+    "rank_cover_pct": 100.0,
+    "rows": 36
+   },
+   "PC 전체|산지 일반(청송)": {
+    "imp": 45,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 8.98,
+    "rank_cover_pct": 100.0,
+    "rows": 29
+   }
+  },
+  "2026-11-24~12-03": {
+   "네이버 자체 모바일|제품명(얼음골·사과하나)": {
+    "imp": 148,
+    "clk": 1,
+    "ctr_pct": 0.68,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 55,
+    "rank_w": 6.69,
+    "rank_cover_pct": 100.0,
+    "rows": 79
+   },
+   "네이버 자체 모바일|산지 일반(청송)": {
+    "imp": 344,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 6.93,
+    "rank_cover_pct": 100.0,
+    "rows": 101
+   },
+   "당근 모바일|제품명(얼음골·사과하나)": {
+    "imp": 46,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 2.32,
+    "rank_cover_pct": 100.0,
+    "rows": 7
+   },
+   "당근 모바일|산지 일반(청송)": {
+    "imp": 1562,
+    "clk": 7,
+    "ctr_pct": 0.45,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 602,
+    "rank_w": 3.18,
+    "rank_cover_pct": 100.0,
+    "rows": 11
+   },
+   "기타 제휴 모바일|제품명(얼음골·사과하나)": {
+    "imp": 4,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 4.25,
+    "rank_cover_pct": 100.0,
+    "rows": 4
+   },
+   "기타 제휴 모바일|산지 일반(청송)": {
+    "imp": 29,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 5.73,
+    "rank_cover_pct": 100.0,
+    "rows": 16
+   },
+   "PC 전체|제품명(얼음골·사과하나)": {
+    "imp": 36,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 6.38,
+    "rank_cover_pct": 100.0,
+    "rows": 22
+   },
+   "PC 전체|산지 일반(청송)": {
+    "imp": 38,
+    "clk": 0,
+    "ctr_pct": 0.0,
+    "buy": 0.0,
+    "conv": 0.0,
+    "cost": 0,
+    "rank_w": 8.72,
+    "rank_cover_pct": 100.0,
+    "rows": 25
+   }
+  }
+ },
+ "recent_vs_janmay_naver_mobile_name": {
+  "imp": 492,
+  "observed_clk": 1,
+  "expected_clk_at_janmay_subgroup_ctr": 9.61,
+  "p_le_observed": 0.0007,
+  "rank_recent": 6.86,
+  "rank_janmay": 5.81,
+  "청송사과즙_only": {
+   "imp": 131,
+   "clk": 0,
+   "rank": 8.88,
+   "janmay_ctr_pct": 1.7,
+   "janmay_rank": 9.18,
+   "p_zero_at_janmay_ctr": 0.107
+  }
+ },
+ "monthly_naver_mobile_2026": {
+  "2026-01": {
+   "imp": 1813,
+   "clk": 28,
+   "ctr_pct": 1.54,
+   "buy": 1.0,
+   "conv": 1.0,
+   "cost": 2178,
+   "rank_w": 4.23,
+   "rank_cover_pct": 100.0,
+   "rows": 563
+  },
+  "2026-02": {
+   "imp": 1434,
+   "clk": 24,
+   "ctr_pct": 1.67,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 1760,
+   "rank_w": 4.97,
+   "rank_cover_pct": 100.0,
+   "rows": 525
+  },
+  "2026-03": {
+   "imp": 1608,
+   "clk": 37,
+   "ctr_pct": 2.3,
+   "buy": 2.0,
+   "conv": 3.0,
+   "cost": 2838,
+   "rank_w": 4.39,
+   "rank_cover_pct": 100.0,
+   "rows": 580
+  },
+  "2026-04": {
+   "imp": 1008,
+   "clk": 17,
+   "ctr_pct": 1.69,
+   "buy": 0.0,
+   "conv": 1.0,
+   "cost": 1125,
+   "rank_w": 4.66,
+   "rank_cover_pct": 100.0,
+   "rows": 459
+  },
+  "2026-05": {
+   "imp": 801,
+   "clk": 16,
+   "ctr_pct": 2.0,
+   "buy": 1.0,
+   "conv": 1.0,
+   "cost": 1372,
+   "rank_w": 4.9,
+   "rank_cover_pct": 100.0,
+   "rows": 341
+  }
+ },
+ "spec_queries_naver_mobile": {
+  "11/19~11/30 (광고 제목에 120ml 50포 포함)": {
+   "imp": 120,
+   "clk": 0,
+   "ctr_pct": 0.0,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 0,
+   "rank_w": 5.64,
+   "rank_cover_pct": 100.0,
+   "rows": 48,
+   "upper95_ctr_if_zero": 2.47,
+   "top_queries": [
+    "청송사과즙50포",
+    "청송사과즙50개",
+    "50개청송사과즙",
+    "얼음골사과즙50포",
+    "청송사과즙120ML",
+    "120ML얼음골"
+   ]
+  },
+  "12/1~12/3 (광고 제목 '청송 얼음골 사과즙 50포')": {
+   "imp": 126,
+   "clk": 0,
+   "ctr_pct": 0.0,
+   "buy": 0.0,
+   "conv": 0.0,
+   "cost": 0,
+   "rank_w": 4.59,
+   "rank_cover_pct": 100.0,
+   "rows": 31,
+   "upper95_ctr_if_zero": 2.35,
+   "top_queries": [
+    "청송사과즙50개",
+    "50개청송사과즙",
+    "청송사과즙120ML",
+    "120ML청송사과즙",
+    "청송사과즙50포",
+    "얼음골사과즙50포"
+   ]
+  }
+ },
+ "purchase_by_media_2026_01_05": {
+  "PC 전체": 1.0,
+  "네이버 자체 모바일": 4.0,
+  "당근 모바일": 0.0,
+  "기타 제휴 모바일": 0.0
+ },
+ "rules": {
+  "order": "우리 농원명 → 얼음골 단독 → 다른 산지 → (청송·얼음골·사과하나 포함 시) 다른 상호 / 가족·용도 / 이름·산지+규격 / 이름·산지 → 다른 상호 → 가족·용도 → 구성·양 → 정보 탐색 → 일반 비교 → 미분류",
+  "generic_group": [
+   "가족·용도",
+   "구성·양",
+   "일반 비교",
+   "정보 탐색(원료·효능·추천)"
+  ],
+  "media": {
+   "네이버 자체 모바일": [
+    "네이버 검색탭 - 모바일",
+    "네이버 쇼핑 - 모바일",
+    "네이버 쇼핑 추천 - 모바일",
+    "네이버 통합검색 - 모바일",
+    "네이버 통합검색 네이버플러스 스토어 - 모바일",
+    "네이버 통합검색 추천-모바일",
+    "네이버플러스 스토어 - 모바일"
+   ],
+   "PC 전체": "device=PC 모든 매체",
+   "당근 모바일": "당근마켓-모바일",
+   "기타 제휴 모바일": "그 외 모바일(다음·쇼핑하우·에누리·폴센트·네이트 등)"
+  }
+ }
+}
