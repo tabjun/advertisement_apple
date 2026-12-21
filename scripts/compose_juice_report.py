@@ -10,7 +10,7 @@ prior=path.read_text(encoding='utf-8-sig')
 marker='<!-- LEGACY_ANALYSIS_BEGIN -->'
 if marker in prior: prior=prior.split(marker,1)[1].rsplit('</details>',1)[0].strip()
 t=s['total']; q=s['top3']; qt=s['clicked_query_totals']
-competitor_table='\n'.join(f"| [{x['seller']}]({x['url']}) | {x['price']:,}원 | {x['reviews']:,} | {x['scope']} |" for x in c)
+competitor_table='\n'.join(f"| {x['seller']} | {x['price']:,}원 | {x['reviews']:,} | {x['scope']} |" for x in c)
 monthly_table='\n'.join(f"| {m['month']} | {m['rows']} | {m['impressions']:,.0f} | {m['clicks']:.0f} | {m['cost']:,.0f} | {m['conversions']:.0f} | {m['ctr']:.2f}% |" for m in s['monthly'])
 media_table='\n'.join(f"| {k} | {v['impressions']:,.0f} | {v['clicks']:.0f} | {v['cost']:,.0f}원 | {v['ctr']:.2f}% | {v['cpc']:.1f}원 | {v['conversions']:.0f} |" for k,v in s['media_groups'].items())
 growth=(Path(__file__).parent/'growth_report_section.md').read_text(encoding='utf-8').replace('(../result/', '(')

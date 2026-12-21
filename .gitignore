@@ -168,3 +168,7 @@ result/*
 !result/juice_search_card_entry_2026-12-03.md
 !result/juice_search_card_154/
 !result/juice_search_card_154/*
+
+# 경쟁 판매자 이름이 그대로 담긴 검색 결과 원본(로컬에만 보관, scripts/analyze_shopping_market.py 입력)
+result/juice_market_serp_2026-10-27.json
+result/juice_plus_serp_2026-10-27.json

@@ -39,7 +39,7 @@
   },
   "additional_card_observations": [
     {
-      "store": "다른 판매처",
+      "store": "검색 카드 판매처 1",
       "price": 27900,
       "ml": 120,
       "packs": 50,
@@ -47,7 +47,7 @@
       "status": "search_card_only_not_selected_option_verified"
     },
     {
-      "store": "다른 판매처",
+      "store": "검색 카드 판매처 2",
       "url": "",
       "price": 29900,
       "ml": 120,
